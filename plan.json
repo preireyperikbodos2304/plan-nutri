@@ -1,0 +1,2303 @@
+{
+ "version": 1,
+ "nota": "Datos del plan de Leire. Edita este archivo para cambiar el plan; la app lo recarga al abrirse.",
+ "target": {
+  "kcal": 1450,
+  "p": 120,
+  "c": 140,
+  "f": 45
+ },
+ "mealTimes": {
+  "desayuno": "08:00",
+  "comida": "14:00",
+  "merienda": "17:30",
+  "cena": "21:00"
+ },
+ "supps": [
+  {
+   "k": "lev_am",
+   "n": "Levadura de cerveza · 2 cápsulas",
+   "t": "08:00",
+   "med": false
+  },
+  {
+   "k": "med_am",
+   "n": "Medicación de la mañana · 1 cápsula",
+   "t": "08:00",
+   "med": true
+  },
+  {
+   "k": "omega3",
+   "n": "Omega-3 · 2 cápsulas",
+   "t": "14:00",
+   "med": false
+  },
+  {
+   "k": "med_pm",
+   "n": "Medicación de la noche · 1 cápsula (con la cena)",
+   "t": "21:00",
+   "med": true
+  },
+  {
+   "k": "lev_pm",
+   "n": "Levadura de cerveza · 2 cápsulas",
+   "t": "21:00",
+   "med": false
+  }
+ ],
+ "dishes": {
+  "desayuno": {
+   "n": "Tostada del Lidl + café con leche de avena",
+   "m": "desayuno",
+   "ing": [
+    [
+     "Tostada integral sésamo y lino (Lidl)",
+     "1 ud",
+     38,
+     1.2,
+     5.8,
+     1
+    ],
+    [
+     "Bebida de avena sin azúcar",
+     "200 ml",
+     80,
+     0.6,
+     13,
+     3
+    ],
+    [
+     "Café",
+     "1 taza",
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "rec": "Tu desayuno de siempre. Si un día puedes, pon 2 lonchas de pavo encima de la tostada (+30 kcal, +6 g de proteína)."
+  },
+  "pollo_horno": {
+   "n": "Pollo al horno con patata y pimientos",
+   "m": "comida",
+   "ing": [
+    [
+     "Pechuga de pollo",
+     "170 g",
+     187,
+     39,
+     0,
+     3.4
+    ],
+    [
+     "Patata",
+     "250 g",
+     193,
+     5,
+     42,
+     0.3
+    ],
+    [
+     "Pimiento y cebolla",
+     "150 g",
+     42,
+     1.5,
+     8,
+     0.3
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "10 g",
+     88,
+     0,
+     0,
+     10
+    ],
+    [
+     "Ensalada verde",
+     "100 g",
+     15,
+     1,
+     2.5,
+     0.2
+    ],
+    [
+     "Fruta de postre",
+     "1 pieza",
+     70,
+     0.5,
+     17,
+     0.2
+    ]
+   ],
+   "rec": "Bandeja: pollo, patata en rodajas, pimiento y cebolla en tiras, ajo, pimentón, orégano, sal y el aceite. 45 min a 200 °C. Haz 2-3 raciones para táper."
+  },
+  "lentejas": {
+   "n": "Lentejas exprés con verduras y pollo",
+   "m": "comida",
+   "ing": [
+    [
+     "Lentejas cocidas (bote)",
+     "250 g",
+     290,
+     22.5,
+     50,
+     1
+    ],
+    [
+     "Cebolla, zanahoria y pimiento",
+     "150 g",
+     45,
+     1.5,
+     8,
+     0.3
+    ],
+    [
+     "Patata",
+     "80 g",
+     62,
+     1.6,
+     13.5,
+     0.1
+    ],
+    [
+     "Pollo a dados",
+     "100 g",
+     110,
+     23,
+     0,
+     2
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "10 g",
+     88,
+     0,
+     0,
+     10
+    ]
+   ],
+   "rec": "Sofríe la verdura con el aceite, añade el pollo, la patata en dados, las lentejas escurridas, pimentón y un vaso de caldo. 15 min a fuego medio. Da para 2 táperes."
+  },
+  "arroz_pollo": {
+   "n": "Arroz salteado con pollo y verduras",
+   "m": "comida",
+   "ing": [
+    [
+     "Arroz (en crudo)",
+     "60 g",
+     210,
+     4.3,
+     47,
+     0.4
+    ],
+    [
+     "Pechuga de pollo",
+     "150 g",
+     165,
+     34.5,
+     0,
+     3
+    ],
+    [
+     "Verduras salteadas",
+     "200 g",
+     60,
+     3,
+     10,
+     0.5
+    ],
+    [
+     "Salsa de soja",
+     "10 ml",
+     6,
+     0.6,
+     0.5,
+     0
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "10 g",
+     88,
+     0,
+     0,
+     10
+    ],
+    [
+     "Fruta de postre",
+     "1 pieza",
+     70,
+     0.5,
+     17,
+     0.2
+    ]
+   ],
+   "rec": "Cuece el arroz. Saltea el pollo a tiras, añade la verdura y al final el arroz y la soja, 2 min a fuego fuerte."
+  },
+  "pasta_pavo": {
+   "n": "Pasta integral con pavo, tomate y calabacín",
+   "m": "comida",
+   "ing": [
+    [
+     "Pasta integral (en crudo)",
+     "60 g",
+     210,
+     8,
+     38,
+     1.5
+    ],
+    [
+     "Pavo picado",
+     "150 g",
+     180,
+     32,
+     0,
+     5
+    ],
+    [
+     "Tomate triturado natural",
+     "150 g",
+     35,
+     1.5,
+     6,
+     0.2
+    ],
+    [
+     "Calabacín",
+     "150 g",
+     25,
+     1.8,
+     3.5,
+     0.3
+    ],
+    [
+     "Queso rallado light",
+     "15 g",
+     45,
+     4.5,
+     0,
+     3
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "5 g",
+     44,
+     0,
+     0,
+     5
+    ],
+    [
+     "Fruta de postre",
+     "1 pieza",
+     70,
+     0.5,
+     17,
+     0.2
+    ]
+   ],
+   "rec": "Dora el pavo con el aceite, añade el calabacín en dados y el tomate con orégano, 10 min. Mezcla con la pasta y el queso por encima."
+  },
+  "garbanzos": {
+   "n": "Ensalada de garbanzos con pollo y huevo",
+   "m": "comida",
+   "ing": [
+    [
+     "Garbanzos cocidos (bote)",
+     "200 g",
+     240,
+     14,
+     34,
+     5
+    ],
+    [
+     "Pollo a la plancha desmenuzado",
+     "100 g",
+     110,
+     23,
+     0,
+     2
+    ],
+    [
+     "Huevo duro",
+     "1 ud",
+     75,
+     6.5,
+     0.5,
+     5
+    ],
+    [
+     "Tomate y pepino",
+     "200 g",
+     35,
+     1.5,
+     6,
+     0.4
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "10 g",
+     88,
+     0,
+     0,
+     10
+    ]
+   ],
+   "rec": "Escurre y lava los garbanzos, mezcla con el resto, aliña con aceite, vinagre de manzana, sal y comino. Un bote da para 2 días."
+  },
+  "libre": {
+   "n": "Comida libre (sin culpa)",
+   "m": "comida",
+   "ing": [
+    [
+     "Comida libre (estimado)",
+     "1 plato",
+     800,
+     30,
+     90,
+     35
+    ]
+   ],
+   "rec": "Disfrútala: un plato, sin repetir, y vuelve al plan en la siguiente comida."
+  },
+  "familiar": {
+   "n": "Comida familiar del pueblo",
+   "m": "comida",
+   "ing": [
+    [
+     "Medio plato de verdura o ensalada primero",
+     "1 plato",
+     60,
+     2,
+     8,
+     2
+    ],
+    [
+     "Plato del guiso familiar (ración normal)",
+     "1 plato",
+     560,
+     32,
+     50,
+     26
+    ],
+    [
+     "Pan",
+     "1 rebanada",
+     30,
+     1,
+     2,
+     0
+    ]
+   ],
+   "rec": "Primero la verdura o la ensalada, luego una ración normal del guiso. Sin repetir."
+  },
+  "comida_ligera": {
+   "n": "Ensalada grande de pollo (día de fiesta)",
+   "m": "comida",
+   "ing": [
+    [
+     "Pechuga de pollo",
+     "150 g",
+     165,
+     34.5,
+     0,
+     3
+    ],
+    [
+     "Ensalada variada",
+     "250 g",
+     45,
+     2.5,
+     7,
+     0.5
+    ],
+    [
+     "Tostadas del Lidl",
+     "2 ud",
+     76,
+     2.4,
+     11.6,
+     2
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "10 g",
+     88,
+     0,
+     0,
+     10
+    ]
+   ],
+   "rec": "Hoy hay comida o cena de fiesta: esta comida es ligera y con mucha proteína para no llegar con hambre."
+  },
+  "fiesta_comida": {
+   "n": "Comida de fiesta",
+   "m": "comida",
+   "ing": [
+    [
+     "Comida de fiesta (estimado)",
+     "1 comida",
+     1000,
+     45,
+     80,
+     50
+    ]
+   ],
+   "rec": "Primero proteína y verdura (jamón, carne, pollo), un plato, sin repetir. Elige 1-2 dulces que te gusten de verdad. Paseo después."
+  },
+  "fiesta_cena": {
+   "n": "Cena de fiesta",
+   "m": "cena",
+   "ing": [
+    [
+     "Cena de fiesta (estimado)",
+     "1 cena",
+     900,
+     40,
+     70,
+     45
+    ]
+   ],
+   "rec": "Primero proteína y verdura, un plato, sin repetir. Bebe agua entre copa y copa; con refresco zero mejor. Mañana, vuelta al plan sin castigos."
+  },
+  "francia_comida": {
+   "n": "Comida en Francia (libre con cabeza)",
+   "m": "comida",
+   "ing": [
+    [
+     "Comida libre de viaje (estimado)",
+     "1 comida",
+     800,
+     30,
+     90,
+     35
+    ]
+   ],
+   "rec": "Una comida libre al día: disfrútala."
+  },
+  "francia_cena": {
+   "n": "Cena en Francia: proteína + verdura",
+   "m": "cena",
+   "ing": [
+    [
+     "Plato de carne, pollo o pescado con verdura (estimado)",
+     "1 plato",
+     600,
+     40,
+     40,
+     28
+    ]
+   ],
+   "rec": "La otra comida del día, equilibrada: proteína y verdura, poco pan."
+  },
+  "skyr_fruta": {
+   "n": "Skyr con manzana y almendras",
+   "m": "merienda",
+   "ing": [
+    [
+     "Skyr natural",
+     "150 g",
+     95,
+     16.5,
+     6,
+     0.3
+    ],
+    [
+     "Manzana",
+     "150 g",
+     78,
+     0.4,
+     21,
+     0.3
+    ],
+    [
+     "Almendras",
+     "10 ud",
+     70,
+     2.5,
+     1.5,
+     6
+    ]
+   ],
+   "rec": "Corta la manzana a dados y mezcla."
+  },
+  "tostadas_pavo": {
+   "n": "2 tostadas del Lidl con pavo y queso batido",
+   "m": "merienda",
+   "ing": [
+    [
+     "Tostadas del Lidl",
+     "2 ud",
+     76,
+     2.4,
+     11.6,
+     2
+    ],
+    [
+     "Pechuga de pavo",
+     "60 g",
+     60,
+     12,
+     1,
+     1
+    ],
+    [
+     "Queso fresco batido 0 %",
+     "100 g",
+     46,
+     8,
+     3.5,
+     0.2
+    ],
+    [
+     "Mandarina",
+     "1 ud",
+     35,
+     0.5,
+     9,
+     0.1
+    ]
+   ],
+   "rec": "Unta el queso batido, pon el pavo encima y una mandarina de postre."
+  },
+  "batido": {
+   "n": "Batido de proteína con plátano (después del gym)",
+   "m": "merienda",
+   "ing": [
+    [
+     "Proteína en polvo",
+     "30 g",
+     115,
+     24,
+     2,
+     1.5
+    ],
+    [
+     "Bebida de avena sin azúcar",
+     "200 ml",
+     80,
+     0.6,
+     13,
+     3
+    ],
+    [
+     "Plátano",
+     "120 g",
+     105,
+     1.3,
+     27,
+     0.4
+    ]
+   ],
+   "rec": "Bátelo todo. Si no tienes proteína en polvo, cámbialo por skyr con plátano."
+  },
+  "merluza": {
+   "n": "Crema de verduras + merluza al vapor",
+   "m": "cena",
+   "ing": [
+    [
+     "Merluza",
+     "200 g",
+     172,
+     34,
+     0,
+     3
+    ],
+    [
+     "Crema de verduras (calabacín, puerro, zanahoria, patata)",
+     "300 ml",
+     110,
+     3,
+     20,
+     1.5
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "10 g",
+     88,
+     0,
+     0,
+     10
+    ],
+    [
+     "Pan integral",
+     "40 g",
+     100,
+     4,
+     17,
+     1.5
+    ]
+   ],
+   "rec": "Crema: cuece 2 calabacines, 1 puerro, 1 zanahoria y 1 patata pequeña 20 min y tritura con aceite (3 cenas). Merluza al vapor o en microondas con limón, 4-5 min."
+  },
+  "tortilla": {
+   "n": "Tortilla con champiñones y trigueros + skyr",
+   "m": "cena",
+   "ing": [
+    [
+     "Huevo",
+     "1 ud",
+     75,
+     6.5,
+     0.5,
+     5
+    ],
+    [
+     "Claras de huevo",
+     "150 ml",
+     75,
+     16,
+     1,
+     0
+    ],
+    [
+     "Champiñones y espárragos trigueros",
+     "200 g",
+     45,
+     4.5,
+     5,
+     0.5
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "5 g",
+     44,
+     0,
+     0,
+     5
+    ],
+    [
+     "Pan integral",
+     "40 g",
+     100,
+     4,
+     17,
+     1.5
+    ],
+    [
+     "Skyr natural (postre)",
+     "150 g",
+     95,
+     16.5,
+     6,
+     0.3
+    ]
+   ],
+   "rec": "Saltea la verdura, añade el huevo batido con las claras y cuaja a fuego medio."
+  },
+  "salmon": {
+   "n": "Salmón al horno con judías verdes y patata",
+   "m": "cena",
+   "ing": [
+    [
+     "Salmón",
+     "150 g",
+     312,
+     30,
+     0,
+     20
+    ],
+    [
+     "Judías verdes",
+     "200 g",
+     62,
+     3.6,
+     10,
+     0.4
+    ],
+    [
+     "Patata",
+     "150 g",
+     116,
+     3,
+     25,
+     0.2
+    ]
+   ],
+   "rec": "Salmón al horno 12-15 min a 200 °C con limón y eneldo. Judías y patata cocidas o al vapor."
+  },
+  "fajitas": {
+   "n": "Fajitas de pavo con verduras",
+   "m": "cena",
+   "ing": [
+    [
+     "Pavo picado",
+     "150 g",
+     180,
+     32,
+     0,
+     5
+    ],
+    [
+     "Pimiento y cebolla",
+     "150 g",
+     42,
+     1.5,
+     8,
+     0.3
+    ],
+    [
+     "Tortillas integrales de trigo",
+     "2 ud (80 g)",
+     230,
+     7,
+     36,
+     6
+    ],
+    [
+     "Tomate natural + yogur natural",
+     "60 g",
+     40,
+     2,
+     4,
+     1
+    ]
+   ],
+   "rec": "Saltea el pavo con la verdura y especias de fajitas (o comino y pimentón). Rellena las tortillas o usa hojas de lechuga romana."
+  },
+  "hamburguesa": {
+   "n": "Hamburguesa casera + ensalada",
+   "m": "cena",
+   "ing": [
+    [
+     "Carne picada magra (pollo o ternera 5 %)",
+     "150 g",
+     190,
+     31,
+     0,
+     7.5
+    ],
+    [
+     "Pan de hamburguesa integral",
+     "60 g",
+     150,
+     6,
+     26,
+     2.5
+    ],
+    [
+     "Queso light",
+     "1 loncha",
+     50,
+     5,
+     0,
+     3
+    ],
+    [
+     "Lechuga, tomate y cebolla",
+     "100 g",
+     20,
+     1,
+     4,
+     0.2
+    ],
+    [
+     "Ensalada con AOVE",
+     "5 g aceite",
+     50,
+     0.5,
+     2,
+     5
+    ]
+   ],
+   "rec": "Aliña la carne con sal, ajo en polvo y pimentón, forma la hamburguesa y hazla a la plancha. Si te apetecen patatas: 1 pequeña en la freidora de aire."
+  },
+  "pizza_fajita": {
+   "n": "Pizza fajita",
+   "m": "cena",
+   "ing": [
+    [
+     "Tortilla integral de trigo",
+     "60 g",
+     172,
+     5,
+     27,
+     4.5
+    ],
+    [
+     "Tomate triturado con orégano",
+     "40 g",
+     12,
+     0.5,
+     2,
+     0
+    ],
+    [
+     "Jamón dulce extra (>90 % carne)",
+     "60 g",
+     66,
+     12,
+     1,
+     1.8
+    ],
+    [
+     "Queso rallado light o mozzarella light",
+     "30 g",
+     84,
+     8.5,
+     0.5,
+     5.5
+    ],
+    [
+     "Champiñón y pimiento",
+     "60 g",
+     15,
+     1,
+     2,
+     0.2
+    ],
+    [
+     "Ensalada con AOVE",
+     "5 g aceite",
+     55,
+     1,
+     3,
+     5
+    ]
+   ],
+   "rec": "Tortilla en la bandeja, tomate, jamón dulce, queso y verdura. 8-10 min a 200 °C hasta que la base cruja. El tomate frito lleva más azúcar: si lo usas, solo 1 cucharada."
+  },
+  "revuelto": {
+   "n": "Revuelto de calabacín + sopa de fideos + skyr",
+   "m": "cena",
+   "ing": [
+    [
+     "Huevo + claras",
+     "1 ud + 150 ml",
+     150,
+     22.5,
+     1,
+     5
+    ],
+    [
+     "Calabacín",
+     "200 g",
+     34,
+     2.4,
+     6,
+     0.4
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "5 g",
+     44,
+     0,
+     0,
+     5
+    ],
+    [
+     "Sopa de fideos (caldo + 20 g fideos)",
+     "300 ml",
+     90,
+     3,
+     16,
+     0.5
+    ],
+    [
+     "Skyr natural",
+     "150 g",
+     95,
+     16.5,
+     6,
+     0.3
+    ]
+   ],
+   "rec": "Saltea el calabacín y añade el huevo con las claras. Sopa: caldo de verduras con 20 g de fideos finos, 5 min."
+  }
+ },
+ "week": {
+  "0": {
+   "comida": "familiar",
+   "merienda": "tostadas_pavo",
+   "cena": "revuelto"
+  },
+  "1": {
+   "comida": "pollo_horno",
+   "merienda": "skyr_fruta",
+   "cena": "merluza"
+  },
+  "2": {
+   "comida": "lentejas",
+   "merienda": "tostadas_pavo",
+   "cena": "tortilla"
+  },
+  "3": {
+   "comida": "arroz_pollo",
+   "merienda": "skyr_fruta",
+   "cena": "salmon"
+  },
+  "4": {
+   "comida": "pasta_pavo",
+   "merienda": "tostadas_pavo",
+   "cena": "fajitas"
+  },
+  "5": {
+   "comida": "garbanzos",
+   "merienda": "batido",
+   "cena": "hamburguesa"
+  },
+  "6": {
+   "comida": "libre",
+   "merienda": "skyr_fruta",
+   "cena": "pizza_fajita"
+  }
+ },
+ "menuOverrides": {
+  "2026-12-23": {
+   "comida": "comida_ligera",
+   "cena": "fiesta_cena",
+   "fiesta": "Cena de Navidad con amigas"
+  },
+  "2026-12-24": {
+   "comida": "comida_ligera",
+   "cena": "fiesta_cena",
+   "fiesta": "Nochebuena"
+  },
+  "2026-12-25": {
+   "comida": "fiesta_comida",
+   "merienda": "skyr_fruta",
+   "cena": "fiesta_cena",
+   "fiesta": "Navidad: comida y cena"
+  },
+  "2026-12-26": {
+   "comida": "fiesta_comida",
+   "cena": "revuelto",
+   "fiesta": "Comida de San Esteban"
+  },
+  "2026-12-27": {
+   "comida": "francia_comida",
+   "cena": "francia_cena",
+   "viaje": "Francia con Erik"
+  },
+  "2026-12-28": {
+   "comida": "francia_comida",
+   "cena": "francia_cena",
+   "viaje": "Francia con Erik"
+  },
+  "2026-12-29": {
+   "comida": "francia_comida",
+   "cena": "francia_cena",
+   "viaje": "Francia con Erik"
+  },
+  "2026-12-30": {
+   "comida": "francia_comida",
+   "cena": "francia_cena",
+   "viaje": "Francia con Erik"
+  },
+  "2026-12-31": {
+   "comida": "comida_ligera",
+   "cena": "fiesta_cena",
+   "fiesta": "Cena de Fin de Año"
+  },
+  "2027-01-06": {
+   "comida": "fiesta_comida",
+   "cena": "revuelto",
+   "fiesta": "Comida de Reyes"
+  }
+ },
+ "sessions": {
+  "pierna": {
+   "n": "Pierna + core",
+   "ic": "🦵",
+   "zones": [
+    [
+     "Peso libre",
+     [
+      [
+       "sent_barra",
+       "Sentadilla con barra",
+       4,
+       "10",
+       "90 s",
+       10
+      ],
+      [
+       "bulgara",
+       "Sentadilla búlgara",
+       3,
+       "10/pierna",
+       "75 s",
+       8
+      ],
+      [
+       "stepup",
+       "Step-up a banco con mancuernas",
+       3,
+       "10/pierna",
+       "60 s",
+       6
+      ]
+     ]
+    ],
+    [
+     "Máquinas",
+     [
+      [
+       "prensa",
+       "Prensa",
+       3,
+       "12",
+       "90 s",
+       53
+      ],
+      [
+       "ext_cuad",
+       "Extensión de cuádriceps",
+       3,
+       "15",
+       "60 s",
+       25
+      ],
+      [
+       "aductores",
+       "Aductores (abductores interiores)",
+       3,
+       "15",
+       "45 s",
+       27
+      ]
+     ]
+    ],
+    [
+     "Core",
+     [
+      [
+       "plancha",
+       "Plancha",
+       3,
+       "30-45 s",
+       "45 s",
+       0
+      ],
+      [
+       "elev_piernas",
+       "Elevaciones de piernas",
+       3,
+       "12",
+       "45 s",
+       0
+      ]
+     ]
+    ]
+   ],
+   "cinta": true
+  },
+  "torsoA": {
+   "n": "Torso A: espalda, pecho y hombro",
+   "ic": "💪",
+   "zones": [
+    [
+     "Máquinas",
+     [
+      [
+       "jalon",
+       "Jalón al pecho",
+       4,
+       "10-12",
+       "75 s",
+       30
+      ],
+      [
+       "remo_maq",
+       "Remo en máquina",
+       3,
+       "12",
+       "60 s",
+       25
+      ],
+      [
+       "press_pecho",
+       "Press de pecho en máquina",
+       3,
+       "10-12",
+       "60 s",
+       17
+      ],
+      [
+       "press_hombro_maq",
+       "Press de hombro en máquina",
+       3,
+       "10-12",
+       "60 s",
+       12
+      ],
+      [
+       "facepull",
+       "Face pull en polea",
+       3,
+       "15",
+       "45 s",
+       0
+      ]
+     ]
+    ],
+    [
+     "Peso libre",
+     [
+      [
+       "remo_manc",
+       "Remo con mancuerna a una mano",
+       3,
+       "10/lado",
+       "60 s",
+       9
+      ],
+      [
+       "laterales",
+       "Elevaciones laterales (pollito)",
+       3,
+       "12-15",
+       "45 s",
+       3
+      ]
+     ]
+    ]
+   ],
+   "cinta": true
+  },
+  "gluteo": {
+   "n": "Glúteo + femoral + abdomen",
+   "ic": "🍑",
+   "zones": [
+    [
+     "Máquinas",
+     [
+      [
+       "hip_thrust",
+       "Hip thrust en máquina",
+       4,
+       "8-12",
+       "90 s",
+       0
+      ],
+      [
+       "curl_fem",
+       "Curl femoral",
+       3,
+       "12",
+       "60 s",
+       20
+      ],
+      [
+       "abduccion",
+       "Abducción en máquina",
+       3,
+       "15-20",
+       "45 s",
+       0
+      ],
+      [
+       "patada_polea",
+       "Patada de glúteo en polea",
+       3,
+       "12-15/pierna",
+       "45 s",
+       0
+      ],
+      [
+       "hiperext",
+       "Hiperextensiones en banco",
+       3,
+       "12-15",
+       "60 s",
+       0
+      ]
+     ]
+    ],
+    [
+     "Peso libre",
+     [
+      [
+       "goblet",
+       "Sentadilla goblet",
+       3,
+       "12",
+       "75 s",
+       11
+      ],
+      [
+       "zancada_atras",
+       "Zancadas hacia atrás con mancuernas",
+       3,
+       "10/pierna",
+       "60 s",
+       8
+      ]
+     ]
+    ],
+    [
+     "Abdomen",
+     [
+      [
+       "crunch",
+       "Crunch",
+       3,
+       "15",
+       "45 s",
+       0
+      ],
+      [
+       "plancha_lat",
+       "Plancha lateral",
+       3,
+       "30 s/lado",
+       "45 s",
+       0
+      ]
+     ]
+    ]
+   ],
+   "cinta": true
+  },
+  "torsoB": {
+   "n": "Torso B + brazos + circuito",
+   "ic": "💪",
+   "zones": [
+    [
+     "Máquinas",
+     [
+      [
+       "jalon_estrecho",
+       "Jalón agarre estrecho",
+       3,
+       "12",
+       "60 s",
+       25
+      ],
+      [
+       "remo_polea",
+       "Remo sentado en polea",
+       3,
+       "12",
+       "60 s",
+       25
+      ],
+      [
+       "pecdeck",
+       "Contractor de pecho (pec deck)",
+       3,
+       "12-15",
+       "45 s",
+       15
+      ],
+      [
+       "triceps_polea",
+       "Extensión de tríceps en polea",
+       3,
+       "12-15",
+       "45 s",
+       0
+      ]
+     ]
+    ],
+    [
+     "Peso libre",
+     [
+      [
+       "press_hombro_manc",
+       "Press de hombro con mancuernas, sentada",
+       3,
+       "10",
+       "60 s",
+       5
+      ],
+      [
+       "curl",
+       "Curl con barra o mancuernas",
+       3,
+       "12",
+       "45 s",
+       0
+      ],
+      [
+       "fondos",
+       "Fondos en banco",
+       3,
+       "12",
+       "45 s",
+       0
+      ]
+     ]
+    ],
+    [
+     "Circuito (3 vueltas, 2 min entre vueltas)",
+     [
+      [
+       "sent_salto",
+       "Sentadillas con salto",
+       3,
+       "12",
+       "—",
+       0
+      ],
+      [
+       "zancada_press",
+       "Zancadas con press",
+       3,
+       "10",
+       "—",
+       8
+      ],
+      [
+       "escaladores",
+       "Escaladores",
+       3,
+       "20",
+       "—",
+       0
+      ],
+      [
+       "burpees",
+       "Burpees",
+       3,
+       "8",
+       "—",
+       0
+      ],
+      [
+       "crunch_disco",
+       "Crunch con disco",
+       3,
+       "15",
+       "—",
+       5
+      ]
+     ]
+    ]
+   ],
+   "cinta": false,
+   "extra": "Termina con 5-10 min de cinta suave."
+  },
+  "exPierna": {
+   "n": "Exprés pierna y glúteo",
+   "ic": "🦵",
+   "zones": [
+    [
+     "Gym",
+     [
+      [
+       "sent_barra",
+       "Sentadilla con barra",
+       3,
+       "10",
+       "90 s",
+       10
+      ],
+      [
+       "hip_thrust",
+       "Hip thrust en máquina",
+       3,
+       "10",
+       "90 s",
+       0
+      ],
+      [
+       "prensa",
+       "Prensa",
+       3,
+       "12",
+       "75 s",
+       53
+      ],
+      [
+       "abduccion",
+       "Abducción en máquina",
+       3,
+       "15",
+       "45 s",
+       0
+      ]
+     ]
+    ]
+   ],
+   "extra": "Después de 3 semanas sin gym, baja un 10-20 % los pesos. Al final, 10 min de cinta inclinada."
+  },
+  "exTorso": {
+   "n": "Exprés torso",
+   "ic": "💪",
+   "zones": [
+    [
+     "Gym",
+     [
+      [
+       "jalon",
+       "Jalón al pecho",
+       3,
+       "12",
+       "60 s",
+       30
+      ],
+      [
+       "remo_maq",
+       "Remo en máquina",
+       3,
+       "12",
+       "60 s",
+       25
+      ],
+      [
+       "press_pecho",
+       "Press de pecho en máquina",
+       3,
+       "12",
+       "60 s",
+       17
+      ],
+      [
+       "laterales",
+       "Elevaciones laterales",
+       3,
+       "15",
+       "45 s",
+       3
+      ]
+     ]
+    ]
+   ],
+   "extra": "Al final, 10 min de cinta inclinada."
+  },
+  "casaA": {
+   "n": "Casa A: pierna y glúteo",
+   "ic": "🏠",
+   "zones": [
+    [
+     "4 vueltas · 45 s trabajo / 15 s descanso",
+     [
+      [
+       "c_sent",
+       "Sentadilla (con mochila de libros)",
+       4,
+       "45 s",
+       "15 s",
+       0
+      ],
+      [
+       "c_zanc",
+       "Zancada atrás alterna",
+       4,
+       "45 s",
+       "15 s",
+       0
+      ],
+      [
+       "c_puente",
+       "Puente de glúteo a una pierna",
+       4,
+       "45 s",
+       "15 s",
+       0
+      ],
+      [
+       "c_bulg",
+       "Búlgara con el pie en una silla",
+       4,
+       "45 s",
+       "15 s",
+       0
+      ],
+      [
+       "c_patada",
+       "Patada de glúteo a cuatro patas",
+       4,
+       "45 s",
+       "15 s",
+       0
+      ],
+      [
+       "c_plancha",
+       "Plancha",
+       4,
+       "45 s",
+       "15 s",
+       0
+      ]
+     ]
+    ]
+   ],
+   "extra": "Con goma elástica (mini band) si la tienes. Plan mínimo: 2 vueltas."
+  },
+  "casaB": {
+   "n": "Casa B: torso, core y cardio",
+   "ic": "🏠",
+   "zones": [
+    [
+     "4 vueltas · 40 s trabajo / 20 s descanso",
+     [
+      [
+       "c_flex",
+       "Flexiones (en mesa o de rodillas)",
+       4,
+       "40 s",
+       "20 s",
+       0
+      ],
+      [
+       "c_remo",
+       "Remo con mochila",
+       4,
+       "40 s",
+       "20 s",
+       0
+      ],
+      [
+       "c_fondos",
+       "Fondos en silla",
+       4,
+       "40 s",
+       "20 s",
+       0
+      ],
+      [
+       "c_escal",
+       "Escaladores",
+       4,
+       "40 s",
+       "20 s",
+       0
+      ],
+      [
+       "c_superman",
+       "Superman",
+       4,
+       "40 s",
+       "20 s",
+       0
+      ],
+      [
+       "c_plancha_lat",
+       "Plancha lateral",
+       4,
+       "40 s",
+       "20 s",
+       0
+      ],
+      [
+       "c_burpee",
+       "Burpees o step jacks",
+       4,
+       "40 s",
+       "20 s",
+       0
+      ]
+     ]
+    ]
+   ],
+   "extra": "Plan mínimo: 2 vueltas."
+  }
+ },
+ "runLevels": {
+  "1": "8 × (1 min trote + 2 min caminar)",
+  "2": "8 × (1 min 30 s trote + 1 min 30 s caminar)",
+  "3": "6 × (2 min trote + 2 min caminar)",
+  "4": "5 × (3 min trote + 2 min caminar)",
+  "5": "4 × (4 min trote + 1 min 30 s caminar)",
+  "6": "3 × (6 min trote + 2 min caminar)",
+  "7": "2 × (10 min trote + 2 min caminar)"
+ },
+ "cintaProtocol": "Protocolo cinta inclinada: 0-5 min 5 % a 3,5 km/h · 5-10 min 8 % a 4 · 10-15 min 11 % a 4,2 · 15-20 min 9 % a 3,8 · 20-25 min 12 % a 4,2.",
+ "asthmaNote": "Asma: ritmo en el que puedas hablar, 5 min de calentamiento caminando, boca y nariz tapadas si hace frío, inhalador como te indicó tu médico. Si notas pitos u opresión, camina.",
+ "events": [
+  [
+   "c1",
+   "2026-12-15",
+   "15:30",
+   120,
+   "uni",
+   "Clase"
+  ],
+  [
+   "c2",
+   "2026-12-16",
+   "08:30",
+   240,
+   "uni",
+   "Clase"
+  ],
+  [
+   "c3",
+   "2026-12-17",
+   "10:30",
+   120,
+   "uni",
+   "Clase"
+  ],
+  [
+   "x1",
+   "2027-01-11",
+   "09:00",
+   90,
+   "examen",
+   "Examen final 1"
+  ],
+  [
+   "x2",
+   "2027-01-14",
+   "11:00",
+   90,
+   "examen",
+   "Examen final 2"
+  ],
+  [
+   "x3",
+   "2027-01-15",
+   "11:00",
+   90,
+   "examen",
+   "Examen final 3"
+  ],
+  [
+   "v1",
+   "2026-12-19",
+   "09:00",
+   0,
+   "viaje",
+   "Me voy al pueblo (sin gym hasta el 10 de enero)"
+  ],
+  [
+   "v2",
+   "2026-12-27",
+   "00:00",
+   0,
+   "viaje",
+   "Francia con Erik (27-30 dic)"
+  ],
+  [
+   "v3",
+   "2027-01-10",
+   "17:00",
+   0,
+   "viaje",
+   "Vuelta a Barcelona"
+  ],
+  [
+   "p1",
+   "2026-12-14",
+   "08:00",
+   10,
+   "pesaje",
+   "Pesarse (día 1: cintura y fotos)"
+  ],
+  [
+   "p2",
+   "2026-12-21",
+   "08:00",
+   10,
+   "pesaje",
+   "Pesarse"
+  ],
+  [
+   "p3",
+   "2027-01-04",
+   "08:00",
+   10,
+   "pesaje",
+   "Pesarse (si sale alto, es agua de las fiestas)"
+  ],
+  [
+   "p4",
+   "2027-01-11",
+   "07:00",
+   10,
+   "pesaje",
+   "Pesarse (rápido, que hay examen)"
+  ],
+  [
+   "p5",
+   "2027-01-18",
+   "08:00",
+   10,
+   "pesaje",
+   "Pesarse + cintura"
+  ],
+  [
+   "p6",
+   "2027-01-25",
+   "08:00",
+   10,
+   "pesaje",
+   "Pesarse"
+  ],
+  [
+   "p7",
+   "2027-02-01",
+   "08:00",
+   10,
+   "pesaje",
+   "Pesaje final de enero: cintura y fotos"
+  ],
+  [
+   "r1",
+   "2026-12-20",
+   "20:30",
+   15,
+   "revision",
+   "Revisión semanal con Erik"
+  ],
+  [
+   "r2",
+   "2027-01-03",
+   "20:30",
+   15,
+   "revision",
+   "Revisión semanal con Erik"
+  ],
+  [
+   "r3",
+   "2027-01-10",
+   "20:30",
+   15,
+   "revision",
+   "Revisión semanal con Erik"
+  ],
+  [
+   "r4",
+   "2027-01-17",
+   "20:30",
+   15,
+   "revision",
+   "Revisión semanal con Erik"
+  ],
+  [
+   "r5",
+   "2027-01-24",
+   "20:30",
+   15,
+   "revision",
+   "Revisión semanal con Erik"
+  ],
+  [
+   "r6",
+   "2027-01-31",
+   "20:30",
+   15,
+   "revision",
+   "Revisión semanal con Erik: pide el plan de febrero"
+  ],
+  [
+   "t01",
+   "2026-12-14",
+   "09:00",
+   75,
+   "gym",
+   "pierna"
+  ],
+  [
+   "t02",
+   "2026-12-15",
+   "09:30",
+   75,
+   "gym",
+   "torsoA"
+  ],
+  [
+   "t03",
+   "2026-12-16",
+   "15:00",
+   75,
+   "gym",
+   "gluteo"
+  ],
+  [
+   "t04",
+   "2026-12-17",
+   "15:00",
+   45,
+   "cardio",
+   1
+  ],
+  [
+   "t05",
+   "2026-12-18",
+   "09:00",
+   70,
+   "gym",
+   "torsoB"
+  ],
+  [
+   "t06",
+   "2026-12-19",
+   "10:00",
+   40,
+   "run",
+   1
+  ],
+  [
+   "t07",
+   "2026-12-20",
+   "11:00",
+   45,
+   "paseo",
+   "Paseo largo + estiramientos"
+  ],
+  [
+   "t08",
+   "2026-12-21",
+   "10:00",
+   35,
+   "casa",
+   "casaA"
+  ],
+  [
+   "t09",
+   "2026-12-22",
+   "10:00",
+   40,
+   "run",
+   1
+  ],
+  [
+   "t10",
+   "2026-12-23",
+   "10:00",
+   35,
+   "casa",
+   "casaB"
+  ],
+  [
+   "t11",
+   "2026-12-24",
+   "10:00",
+   40,
+   "run",
+   2
+  ],
+  [
+   "t12",
+   "2026-12-25",
+   "16:30",
+   45,
+   "paseo",
+   "Paseo después de la comida de Navidad"
+  ],
+  [
+   "t13",
+   "2026-12-26",
+   "10:00",
+   35,
+   "casa",
+   "casaA"
+  ],
+  [
+   "t14",
+   "2026-12-27",
+   "09:00",
+   0,
+   "pasos",
+   "Francia: 12.000 pasos"
+  ],
+  [
+   "t15",
+   "2026-12-28",
+   "09:00",
+   0,
+   "pasos",
+   "Francia: 12.000 pasos"
+  ],
+  [
+   "t16",
+   "2026-12-29",
+   "09:00",
+   0,
+   "pasos",
+   "Francia: 12.000 pasos"
+  ],
+  [
+   "t17",
+   "2026-12-30",
+   "09:00",
+   0,
+   "pasos",
+   "Francia: 12.000 pasos"
+  ],
+  [
+   "t18",
+   "2026-12-31",
+   "10:00",
+   40,
+   "run",
+   2
+  ],
+  [
+   "t19",
+   "2027-01-01",
+   "12:00",
+   45,
+   "paseo",
+   "Paseo de Año Nuevo"
+  ],
+  [
+   "t20",
+   "2027-01-02",
+   "10:00",
+   35,
+   "casa",
+   "casaB"
+  ],
+  [
+   "t21",
+   "2027-01-03",
+   "10:00",
+   40,
+   "run",
+   3
+  ],
+  [
+   "t22",
+   "2027-01-04",
+   "10:00",
+   35,
+   "casa",
+   "casaA"
+  ],
+  [
+   "t23",
+   "2027-01-05",
+   "10:00",
+   40,
+   "run",
+   3
+  ],
+  [
+   "t24",
+   "2027-01-06",
+   "10:00",
+   35,
+   "casa",
+   "casaB"
+  ],
+  [
+   "t25",
+   "2027-01-07",
+   "10:00",
+   35,
+   "casa",
+   "casaA"
+  ],
+  [
+   "t26",
+   "2027-01-08",
+   "10:00",
+   40,
+   "run",
+   4
+  ],
+  [
+   "t27",
+   "2027-01-09",
+   "10:00",
+   35,
+   "casa",
+   "casaB"
+  ],
+  [
+   "t28",
+   "2027-01-10",
+   "11:00",
+   40,
+   "paseo",
+   "Paseo antes del viaje"
+  ],
+  [
+   "t29",
+   "2027-01-11",
+   "15:00",
+   45,
+   "gym",
+   "exPierna"
+  ],
+  [
+   "t30",
+   "2027-01-12",
+   "09:30",
+   45,
+   "gym",
+   "exTorso"
+  ],
+  [
+   "t31",
+   "2027-01-13",
+   "15:00",
+   40,
+   "run",
+   4
+  ],
+  [
+   "t32",
+   "2027-01-14",
+   "18:00",
+   20,
+   "paseo",
+   "Paseo de 20 min para despejarte"
+  ],
+  [
+   "t33",
+   "2027-01-15",
+   "15:00",
+   75,
+   "gym",
+   "gluteo"
+  ],
+  [
+   "t34",
+   "2027-01-16",
+   "11:00",
+   40,
+   "run",
+   5
+  ],
+  [
+   "t35",
+   "2027-01-17",
+   "11:00",
+   45,
+   "paseo",
+   "Paseo largo + estiramientos"
+  ],
+  [
+   "t36",
+   "2027-01-18",
+   "09:00",
+   75,
+   "gym",
+   "pierna"
+  ],
+  [
+   "t37",
+   "2027-01-19",
+   "09:30",
+   75,
+   "gym",
+   "torsoA"
+  ],
+  [
+   "t38",
+   "2027-01-20",
+   "09:30",
+   75,
+   "gym",
+   "gluteo"
+  ],
+  [
+   "t39",
+   "2027-01-21",
+   "09:30",
+   45,
+   "cardio",
+   5
+  ],
+  [
+   "t40",
+   "2027-01-22",
+   "09:00",
+   70,
+   "gym",
+   "torsoB"
+  ],
+  [
+   "t41",
+   "2027-01-23",
+   "11:00",
+   40,
+   "run",
+   6
+  ],
+  [
+   "t42",
+   "2027-01-24",
+   "11:00",
+   45,
+   "paseo",
+   "Paseo largo + estiramientos"
+  ],
+  [
+   "t43",
+   "2027-01-25",
+   "09:00",
+   75,
+   "gym",
+   "pierna"
+  ],
+  [
+   "t44",
+   "2027-01-26",
+   "09:30",
+   75,
+   "gym",
+   "torsoA"
+  ],
+  [
+   "t45",
+   "2027-01-27",
+   "09:30",
+   75,
+   "gym",
+   "gluteo"
+  ],
+  [
+   "t46",
+   "2027-01-28",
+   "09:30",
+   45,
+   "cardio",
+   6
+  ],
+  [
+   "t47",
+   "2027-01-29",
+   "09:00",
+   70,
+   "gym",
+   "torsoB"
+  ],
+  [
+   "t48",
+   "2027-01-30",
+   "11:00",
+   40,
+   "run",
+   7
+  ],
+  [
+   "t49",
+   "2027-01-31",
+   "11:00",
+   45,
+   "paseo",
+   "Paseo largo + estiramientos"
+  ]
+ ],
+ "rewards": [
+  [
+   100,
+   "Peli y palomitas en casa (la elige quien más puntos tenga)"
+  ],
+  [
+   250,
+   "Cena especial juntos (comida libre)"
+  ],
+  [
+   450,
+   "Ropa de deporte nueva para cada uno"
+  ],
+  [
+   700,
+   "Escapada de fin de semana"
+  ],
+  [
+   1000,
+   "Sesión de spa o masaje para los dos"
+  ]
+ ],
+ "quotes": [
+  "No tienes que tener ganas. Tienes que empezar: las ganas llegan a los 5 minutos.",
+  "Un día malo con el plan mínimo vale más que un día perfecto que no llega.",
+  "No es una dieta de 21 días. Es la versión de ti que se queda.",
+  "Hoy no se trata de ser perfecta, se trata de no romper la cadena.",
+  "Cada entreno es un voto por la persona que quieres ser.",
+  "Lo difícil es ponerse las zapatillas. Lo demás ya lo sabes hacer.",
+  "La báscula baja a su ritmo. Tus hábitos, no: esos los decides hoy.",
+  "Dos semanas es donde siempre lo dejabas. Esta vez sigues.",
+  "Fallar un día es normal. Fallar dos es el principio del abandono: hoy toca volver.",
+  "El cuerpo que quieres se construye los martes por la mañana, no en enero de golpe.",
+  "Más fuerte que ayer: con una repetición más ya cuenta.",
+  "No compitas con nadie. Compite con la Leire de la semana pasada.",
+  "Disciplina es elegir lo que quieres de verdad por encima de lo que quieres ahora.",
+  "Si hoy cuesta, haz 25 minutos. Mañana te lo agradeces.",
+  "Las Navidades no se ganan, se aguantan. En enero, a tope.",
+  "Erik cuenta contigo, y tú con él. Hoy sumáis los dos.",
+  "Pequeñas acciones repetidas, grandes resultados.",
+  "El mejor entreno es el que haces, no el que planeas.",
+  "Come para entrenar, entrena para sentirte bien, no para castigarte.",
+  "Hoy un poco mejor que ayer. Con eso basta.",
+  "Tu racha es tuya: protégela.",
+  "El progreso no es lineal, pero la constancia sí suma.",
+  "No lo dejes para el lunes. Hoy también es un buen día.",
+  "Estudiar, entrenar, cuidarte: puedes con las tres cosas.",
+  "Recuerda por qué empezaste el 14 de diciembre."
+ ],
+ "presets": [
+  [
+   "Tostada del Lidl",
+   38,
+   1.2,
+   5.8,
+   1
+  ],
+  [
+   "Café con leche de avena",
+   82,
+   0.6,
+   13,
+   3
+  ],
+  [
+   "Pieza de fruta",
+   70,
+   0.5,
+   17,
+   0.2
+  ],
+  [
+   "Yogur proteico",
+   90,
+   15,
+   6,
+   0.3
+  ],
+  [
+   "Puñado de frutos secos (25 g)",
+   150,
+   5,
+   4,
+   13
+  ],
+  [
+   "Onza de chocolate negro",
+   55,
+   1,
+   3,
+   4
+  ],
+  [
+   "Copa de vino",
+   120,
+   0,
+   4,
+   0
+  ],
+  [
+   "Cerveza (caña)",
+   100,
+   1,
+   8,
+   0
+  ],
+  [
+   "Turrón (1 porción)",
+   130,
+   2,
+   13,
+   8
+  ],
+  [
+   "Polvorón",
+   110,
+   1,
+   12,
+   6
+  ],
+  [
+   "Pizza (porción)",
+   280,
+   12,
+   32,
+   11
+  ],
+  [
+   "Hamburguesa de restaurante",
+   650,
+   32,
+   45,
+   35
+  ]
+ ]
+}

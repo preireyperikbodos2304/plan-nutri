@@ -1,0 +1,17 @@
+{
+ "name": "Plan Leire",
+ "short_name": "Plan Leire",
+ "description": "Plan de comidas, entrenos y reto con Erik",
+ "lang": "es",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#f6f0e7",
+ "theme_color": "#e9c9c6",
+ "icons": [
+  {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
