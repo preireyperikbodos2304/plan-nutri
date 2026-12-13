@@ -83,19 +83,19 @@
    "ing": [
     [
      "Pechuga de pollo",
-     "170 g",
-     187,
-     39,
-     0,
-     3.4
+     "200 g",
+     220,
+     46.0,
+     0.0,
+     4.0
     ],
     [
      "Patata",
-     "250 g",
-     193,
-     5,
-     42,
-     0.3
+     "200 g",
+     154,
+     4.0,
+     34.0,
+     0.2
     ],
     [
      "Pimiento y cebolla",
@@ -130,7 +130,7 @@
      0.2
     ]
    ],
-   "rec": "Bandeja: pollo, patata en rodajas, pimiento y cebolla en tiras, ajo, pimentón, orégano, sal y el aceite. 45 min a 200 °C. Haz 2-3 raciones para táper."
+   "rec": "Bandeja: pollo (200 g por ración), patata en rodajas, pimiento y cebolla en tiras, ajo, pimentón, orégano, sal y el aceite. 45 min a 200 °C. Haz 2-3 raciones para táper."
   },
   "lentejas": {
    "n": "Lentejas exprés con verduras y pollo",
@@ -154,10 +154,10 @@
     ],
     [
      "Patata",
-     "80 g",
-     62,
-     1.6,
-     13.5,
+     "100 g",
+     77,
+     2.0,
+     17.0,
      0.1
     ],
     [
@@ -185,19 +185,19 @@
    "ing": [
     [
      "Arroz (en crudo)",
-     "60 g",
-     210,
-     4.3,
-     47,
-     0.4
+     "50 g",
+     175,
+     3.6,
+     39.0,
+     0.3
     ],
     [
      "Pechuga de pollo",
-     "150 g",
-     165,
-     34.5,
-     0,
-     3
+     "180 g",
+     198,
+     41.4,
+     0.0,
+     3.6
     ],
     [
      "Verduras salteadas",
@@ -240,19 +240,19 @@
    "ing": [
     [
      "Pasta integral (en crudo)",
-     "60 g",
-     210,
-     8,
-     38,
-     1.5
+     "50 g",
+     175,
+     6.7,
+     31.5,
+     1.2
     ],
     [
      "Pavo picado",
-     "150 g",
-     180,
-     32,
-     0,
-     5
+     "180 g",
+     216,
+     38.3,
+     0.0,
+     5.9
     ],
     [
      "Tomate triturado natural",
@@ -490,35 +490,35 @@
    "rec": "La otra comida del día, equilibrada: proteína y verdura, poco pan."
   },
   "skyr_fruta": {
-   "n": "Skyr con manzana y almendras",
+   "n": "Skyr con manzana y canela",
    "m": "merienda",
    "ing": [
     [
      "Skyr natural",
-     "150 g",
-     95,
-     16.5,
-     6,
-     0.3
+     "200 g",
+     126,
+     22.0,
+     8.0,
+     0.4
     ],
     [
      "Manzana",
      "150 g",
      78,
      0.4,
-     21,
+     21.0,
      0.3
     ],
     [
-     "Almendras",
-     "10 ud",
-     70,
-     2.5,
-     1.5,
-     6
+     "Canela",
+     "al gusto",
+     0,
+     0,
+     0,
+     0
     ]
    ],
-   "rec": "Corta la manzana a dados y mezcla."
+   "rec": "Corta la manzana a dados, mézclala con el skyr y espolvorea canela."
   },
   "tostadas_pavo": {
    "n": "2 tostadas del Lidl con pavo y queso batido",
@@ -534,11 +534,11 @@
     ],
     [
      "Pechuga de pavo",
-     "60 g",
-     60,
-     12,
-     1,
-     1
+     "90 g",
+     90,
+     18.0,
+     1.5,
+     1.5
     ],
     [
      "Queso fresco batido 0 %",
@@ -560,35 +560,43 @@
    "rec": "Unta el queso batido, pon el pavo encima y una mandarina de postre."
   },
   "batido": {
-   "n": "Batido de proteína con plátano (después del gym)",
+   "n": "Skyr con plátano (después del gym)",
    "m": "merienda",
    "ing": [
     [
-     "Proteína en polvo",
-     "30 g",
-     115,
-     24,
-     2,
-     1.5
-    ],
-    [
-     "Bebida de avena sin azúcar",
-     "200 ml",
-     80,
-     0.6,
-     13,
-     3
+     "Skyr natural",
+     "200 g",
+     126,
+     22.0,
+     8.0,
+     0.4
     ],
     [
      "Plátano",
-     "120 g",
-     105,
-     1.3,
-     27,
-     0.4
+     "100 g",
+     89,
+     1.1,
+     23.0,
+     0.3
+    ],
+    [
+     "Almendras",
+     "10 ud",
+     70,
+     2.5,
+     1.5,
+     6
+    ],
+    [
+     "Canela",
+     "al gusto",
+     0,
+     0,
+     0,
+     0
     ]
    ],
-   "rec": "Bátelo todo. Si no tienes proteína en polvo, cámbialo por skyr con plátano."
+   "rec": "Plátano en rodajas con el skyr y canela. Sin proteína en polvo."
   },
   "merluza": {
    "n": "Crema de verduras + merluza al vapor",
@@ -596,11 +604,11 @@
    "ing": [
     [
      "Merluza",
-     "200 g",
-     172,
-     34,
-     0,
-     3
+     "250 g",
+     215,
+     42.5,
+     0.0,
+     3.8
     ],
     [
      "Crema de verduras (calabacín, puerro, zanahoria, patata)",
@@ -620,11 +628,11 @@
     ],
     [
      "Pan integral",
-     "40 g",
-     100,
-     4,
-     17,
-     1.5
+     "30 g",
+     75,
+     3.0,
+     12.8,
+     1.1
     ]
    ],
    "rec": "Crema: cuece 2 calabacines, 1 puerro, 1 zanahoria y 1 patata pequeña 20 min y tritura con aceite (3 cenas). Merluza al vapor o en microondas con limón, 4-5 min."
@@ -706,10 +714,18 @@
     ],
     [
      "Patata",
-     "150 g",
-     116,
-     3,
-     25,
+     "100 g",
+     77,
+     2.0,
+     17.0,
+     0.1
+    ],
+    [
+     "Queso fresco batido 0 % (postre, con canela)",
+     "100 g",
+     46,
+     8.0,
+     3.5,
      0.2
     ]
    ],
@@ -721,11 +737,11 @@
    "ing": [
     [
      "Pavo picado",
-     "150 g",
-     180,
-     32,
-     0,
-     5
+     "180 g",
+     216,
+     38.3,
+     0.0,
+     5.9
     ],
     [
      "Pimiento y cebolla",
@@ -737,11 +753,11 @@
     ],
     [
      "Tortillas integrales de trigo",
-     "2 ud (80 g)",
-     230,
-     7,
-     36,
-     6
+     "2 ud pequeñas (70 g)",
+     201,
+     6.1,
+     31.5,
+     5.2
     ],
     [
      "Tomate natural + yogur natural",
@@ -760,19 +776,19 @@
    "ing": [
     [
      "Carne picada magra (pollo o ternera 5 %)",
-     "150 g",
-     190,
-     31,
-     0,
-     7.5
+     "180 g",
+     229,
+     37.3,
+     0.0,
+     9.0
     ],
     [
      "Pan de hamburguesa integral",
-     "60 g",
-     150,
-     6,
-     26,
-     2.5
+     "50 g",
+     125,
+     5.0,
+     21.5,
+     2.1
     ],
     [
      "Queso light",
@@ -823,11 +839,11 @@
     ],
     [
      "Jamón dulce extra (>90 % carne)",
-     "60 g",
-     66,
-     12,
-     1,
-     1.8
+     "90 g",
+     99,
+     18.0,
+     1.5,
+     2.7
     ],
     [
      "Queso rallado light o mozzarella light",
@@ -846,12 +862,12 @@
      0.2
     ],
     [
-     "Ensalada con AOVE",
-     "5 g aceite",
-     55,
+     "Ensalada con vinagre y sal",
+     "1 plato",
+     20,
      1,
      3,
-     5
+     0.2
     ]
    ],
    "rec": "Tortilla en la bandeja, tomate, jamón dulce, queso y verdura. 8-10 min a 200 °C hasta que la base cruja. El tomate frito lleva más azúcar: si lo usas, solo 1 cucharada."
