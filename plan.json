@@ -78,24 +78,24 @@
    "rec": "Tu desayuno de siempre. Si un día puedes, pon 2 lonchas de pavo encima de la tostada (+30 kcal, +6 g de proteína)."
   },
   "pollo_horno": {
-   "n": "Pollo al horno con patata y pimientos",
+   "n": "Pollo al horno con calabacín, berenjena y pimientos",
    "m": "comida",
    "ing": [
     [
      "Pechuga de pollo",
-     "200 g",
-     220,
-     46.0,
+     "250 g",
+     275,
+     57.5,
      0.0,
-     4.0
+     5.0
     ],
     [
-     "Patata",
-     "200 g",
-     154,
-     4.0,
-     34.0,
-     0.2
+     "Calabacín y berenjena",
+     "250 g",
+     50,
+     3.0,
+     7.5,
+     0.5
     ],
     [
      "Pimiento y cebolla",
@@ -107,11 +107,11 @@
     ],
     [
      "Aceite de oliva virgen extra",
-     "10 g",
-     88,
-     0,
-     0,
-     10
+     "15 g",
+     133,
+     0.0,
+     0.0,
+     15.0
     ],
     [
      "Ensalada verde",
@@ -130,7 +130,7 @@
      0.1
     ]
    ],
-   "rec": "Bandeja: pollo (200 g por ración), patata en rodajas, pimiento y cebolla en tiras, ajo, pimentón, orégano, sal y el aceite. 45 min a 200 °C. Haz 2-3 raciones para táper."
+   "rec": "Bandeja: pollo, calabacín y berenjena en rodajas, pimiento y cebolla en tiras, ajo, pimentón, orégano, sal y el aceite. 35-40 min a 200 °C. Haz 2-3 raciones para táper."
   },
   "lentejas": {
    "n": "Lentejas exprés con verduras y pollo",
@@ -153,20 +153,20 @@
      0.3
     ],
     [
-     "Patata",
-     "100 g",
-     77,
-     2.0,
-     17.0,
-     0.1
+     "Calabacín",
+     "150 g",
+     26,
+     1.8,
+     3.4,
+     0.4
     ],
     [
      "Pollo a dados",
-     "100 g",
-     110,
-     23,
-     0,
-     2
+     "150 g",
+     165,
+     34.5,
+     0.0,
+     3.0
     ],
     [
      "Aceite de oliva virgen extra",
@@ -177,7 +177,7 @@
      10
     ]
    ],
-   "rec": "Sofríe la verdura con el aceite, añade el pollo, la patata en dados, las lentejas escurridas, pimentón y un vaso de caldo. 15 min a fuego medio. Da para 2 táperes."
+   "rec": "Sofríe la verdura con el aceite, añade el pollo, el calabacín en dados, las lentejas escurridas, pimentón y un vaso de caldo. 15 min a fuego medio. Da para 2 táperes."
   },
   "arroz_pollo": {
    "n": "Arroz salteado con pollo y verduras",
@@ -599,7 +599,7 @@
    "rec": "Plátano en rodajas con el skyr y canela. Sin proteína en polvo."
   },
   "merluza": {
-   "n": "Crema de verduras + merluza al vapor",
+   "n": "Crema de verduras + merluza al vapor + huevo duro",
    "m": "cena",
    "ing": [
     [
@@ -611,11 +611,11 @@
      3.8
     ],
     [
-     "Crema de verduras (calabacín, puerro, zanahoria, patata)",
+     "Crema de verduras (calabacín, puerro, zanahoria, judías verdes)",
      "300 ml",
-     110,
+     75,
      3,
-     20,
+     11,
      1.5
     ],
     [
@@ -633,9 +633,17 @@
      3.0,
      12.8,
      1.1
+    ],
+    [
+     "Huevo duro (en la crema o aparte)",
+     "1 ud",
+     75,
+     6.5,
+     0.5,
+     5
     ]
    ],
-   "rec": "Crema: cuece 2 calabacines, 1 puerro, 1 zanahoria y 1 patata pequeña 20 min y tritura con aceite (3 cenas). Merluza al vapor o en microondas con limón, 4-5 min."
+   "rec": "Crema: cuece 2 calabacines, 1 puerro, 1 zanahoria y un puñado de judías verdes 20 min y tritura con aceite (3 cenas). Merluza al vapor o en microondas con limón, 4-5 min."
   },
   "tortilla": {
    "n": "Tortilla con champiñones y trigueros + skyr",
@@ -693,16 +701,16 @@
    "rec": "Saltea la verdura, añade el huevo batido con las claras y cuaja a fuego medio."
   },
   "salmon": {
-   "n": "Salmón al horno con judías verdes y patata",
+   "n": "Salmón al horno con judías verdes y calabacín",
    "m": "cena",
    "ing": [
     [
      "Salmón",
-     "150 g",
-     312,
-     30,
-     0,
-     20
+     "170 g",
+     354,
+     34.0,
+     0.0,
+     22.6
     ],
     [
      "Judías verdes",
@@ -713,12 +721,12 @@
      0.4
     ],
     [
-     "Patata",
-     "100 g",
-     77,
-     2.0,
-     17.0,
-     0.1
+     "Calabacín a la plancha",
+     "150 g",
+     26,
+     1.8,
+     3.4,
+     0.4
     ],
     [
      "Queso fresco batido 0 % (postre, con canela)",
@@ -729,7 +737,7 @@
      0.2
     ]
    ],
-   "rec": "Salmón al horno 12-15 min a 200 °C con limón y eneldo. Judías y patata cocidas o al vapor."
+   "rec": "Salmón al horno 12-15 min a 200 °C con limón y eneldo. Judías verdes al vapor y calabacín a la plancha."
   },
   "fajitas": {
    "n": "Fajitas de pavo con verduras",
@@ -815,7 +823,7 @@
      5
     ]
    ],
-   "rec": "Aliña la carne con sal, ajo en polvo y pimentón, forma la hamburguesa y hazla a la plancha. Si te apetecen patatas: 1 pequeña en la freidora de aire."
+   "rec": "Aliña la carne con sal, ajo en polvo y pimentón, forma la hamburguesa y hazla a la plancha."
   },
   "pizza_fajita": {
    "n": "Pizza fajita",
@@ -1065,20 +1073,20 @@
      0.3
     ],
     [
-     "Patata",
-     "1 patata pequeña (100 g)",
-     77,
-     2.0,
-     17.0,
-     0.1
+     "Calabacín",
+     "1 calabacín pequeño (150 g)",
+     26,
+     1.8,
+     3.4,
+     0.4
     ],
     [
      "Pollo a dados",
-     "1 patata pequeña (100 g)",
-     110,
-     23,
-     0,
-     2
+     "1 pechuga pequeña a dados (150 g)",
+     165,
+     34.5,
+     0.0,
+     3.0
     ],
     [
      "Aceite de oliva virgen extra",
