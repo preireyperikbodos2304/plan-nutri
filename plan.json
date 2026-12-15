@@ -957,6 +957,147 @@
     ]
    ],
    "rec": "Lo que cenaste el lunes 14 (estimado)."
+  },
+  "media_fajita": {
+   "n": "Media fajita de pollo con lechuga y tomate",
+   "m": "comida",
+   "ing": [
+    [
+     "Tortilla de trigo",
+     "media (30 g)",
+     86,
+     2.5,
+     13.5,
+     2.3
+    ],
+    [
+     "Pollo a la plancha",
+     "media pechuga pequeña (50 g)",
+     55,
+     11.5,
+     0,
+     1
+    ],
+    [
+     "Lechuga y tomate",
+     "medio puñado",
+     8,
+     0.5,
+     1.5,
+     0.1
+    ],
+    [
+     "Aceite para la plancha",
+     "media cucharadita",
+     22,
+     0,
+     0,
+     2.5
+    ]
+   ],
+   "rec": "Media fajita del wrap del lunes, con agua."
+  },
+  "merienda_reforzada": {
+   "n": "Merienda antes del gym: tostadas con pavo + plátano",
+   "m": "merienda",
+   "ing": [
+    [
+     "Tostadas del Lidl",
+     "2 ud",
+     76,
+     2.4,
+     11.6,
+     2
+    ],
+    [
+     "Pechuga de pavo",
+     "4-5 lonchas (90 g)",
+     90,
+     18,
+     1.5,
+     1.5
+    ],
+    [
+     "Queso fresco batido 0 %",
+     "3 cucharadas (100 g)",
+     46,
+     8,
+     3.5,
+     0.2
+    ],
+    [
+     "Mandarina",
+     "1 ud",
+     35,
+     0.5,
+     9,
+     0.1
+    ],
+    [
+     "Plátano",
+     "1 mediano",
+     105,
+     1.3,
+     27,
+     0.4
+    ]
+   ],
+   "rec": "Tómala sobre las 16:45, al salir de trabajar, para llegar con energía al gym."
+  },
+  "lentejas_cena": {
+   "n": "Lentejas exprés con pollo + skyr de postre",
+   "m": "cena",
+   "ing": [
+    [
+     "Lentejas cocidas (bote)",
+     "1 bote pequeño escurrido (250 g)",
+     290,
+     22.5,
+     50,
+     1
+    ],
+    [
+     "Cebolla, zanahoria y pimiento",
+     "1 puñado grande (150 g)",
+     45,
+     1.5,
+     8,
+     0.3
+    ],
+    [
+     "Patata",
+     "1 patata pequeña (100 g)",
+     77,
+     2.0,
+     17.0,
+     0.1
+    ],
+    [
+     "Pollo a dados",
+     "1 patata pequeña (100 g)",
+     110,
+     23,
+     0,
+     2
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "1 cucharada (10 g)",
+     88,
+     0,
+     0,
+     10
+    ],
+    [
+     "Skyr natural (postre)",
+     "1 tarrina grande (200 g)",
+     126,
+     22,
+     8,
+     0.4
+    ]
+   ],
+   "rec": "Las lentejas que tocaban de comida, ahora de cena después del gym: 1 plato hondo lleno. De postre, el skyr."
   }
  },
  "week": {
@@ -1049,10 +1190,15 @@
    "fiesta": "Comida de Reyes"
   },
   "2026-12-14": {
-   "cena": "fajita_pollo"
+   "cena": "media_fajita"
   },
   "2026-12-17": {
    "cena": "merluza"
+  },
+  "2026-12-15": {
+   "comida": "media_fajita",
+   "merienda": "merienda_reforzada",
+   "cena": "lentejas_cena"
   }
  },
  "sessions": {
@@ -1852,7 +1998,7 @@
   [
    "t02",
    "2026-12-15",
-   "09:00",
+   "17:30",
    75,
    "gym",
    "torsoA"
@@ -2232,6 +2378,22 @@
    45,
    "paseo",
    "Paseo largo + estiramientos"
+  ],
+  [
+   "w1",
+   "2026-12-15",
+   "08:15",
+   225,
+   "otro",
+   "Trabajo"
+  ],
+  [
+   "w2",
+   "2026-12-15",
+   "13:15",
+   195,
+   "otro",
+   "Trabajo"
   ]
  ],
  "rewards": [
