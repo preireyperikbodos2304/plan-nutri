@@ -1169,6 +1169,69 @@
     ]
    ],
    "rec": "Sobre las 16:45. Si después del gym tienes hambre, puedes tomarte 1 plátano (opcional, unas 105 kcal)."
+  },
+  "ensalada_cottage": {
+   "n": "Ensalada de tomate, cottage, pollo y verduras + skyr",
+   "m": "cena",
+   "ing": [
+    [
+     "Tomate",
+     "5-6 rodajas (120 g)",
+     22,
+     1,
+     4,
+     0.2
+    ],
+    [
+     "Queso cottage",
+     "4 cucharadas (100 g)",
+     98,
+     11,
+     3.4,
+     4.3
+    ],
+    [
+     "Pollo a la plancha",
+     "media pechuga pequeña (100 g)",
+     110,
+     23,
+     0,
+     2
+    ],
+    [
+     "Calabacín y judías verdes",
+     "1 puñado grande (150 g)",
+     30,
+     2,
+     4.5,
+     0.3
+    ],
+    [
+     "Huevo duro",
+     "1 ud",
+     75,
+     6.5,
+     0.5,
+     5
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "1 cucharadita (5 g)",
+     44,
+     0,
+     0,
+     5
+    ],
+    [
+     "Skyr natural (postre)",
+     "1 tarrina grande (200 g)",
+     126,
+     22,
+     8,
+     0.4
+    ]
+   ],
+   "rec": "Tomate en rodajas con el cottage por encima, el pollo a tiras, la verdura salteada o al vapor y el huevo picado. Aliña con el aceite y sal. De postre, el skyr."
   }
  },
  "week": {
@@ -1269,7 +1332,7 @@
   "2026-12-15": {
    "comida": "media_fajita",
    "merienda": "merienda_ligera",
-   "cena": "lentejas_cena"
+   "cena": "ensalada_cottage"
   }
  },
  "sessions": {
