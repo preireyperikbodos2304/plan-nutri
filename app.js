@@ -23,8 +23,8 @@ let selDay=TODAY<"2026-12-14"?"2026-12-14":TODAY,foodDay=selDay,calM=pd(selDay);
 function loadData(){try{const d=JSON.parse(localStorage.getItem(LS_DATA)||"{}");for(const k of Object.keys(S))if(d[k]&&typeof d[k]==="object")S[k]=d[k]}catch(e){}}
 let saveT=null;
 function saveNow(){try{localStorage.setItem(LS_DATA,JSON.stringify(S))}catch(e){toast("No se ha podido guardar: el móvil no tiene espacio")}}
-function put(){clearTimeout(saveT);saveT=setTimeout(saveNow,150)}
-addEventListener("pagehide",saveNow);document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")saveNow()});
+function put(){clearTimeout(saveT);saveT=setTimeout(saveNow,150);if(typeof scheduleSync==="function")scheduleSync()}
+addEventListener("pagehide",saveNow);document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"){saveNow();if(syncT){clearTimeout(syncT);syncT=null;syncNow()}}});
 // Fotos en IndexedDB
 const URLS={};let idb=null;
 function openIDB(){return new Promise(res=>{try{const r=indexedDB.open("planLeire",1);r.onupgradeneeded=()=>r.result.createObjectStore("photos");r.onsuccess=()=>res(r.result);r.onerror=()=>res(null)}catch(e){res(null)}})}
@@ -121,7 +121,8 @@ function vTrain(){const ev=sessEvents();const next=ev.find(e=>e.date>=TODAY&&!S.
  <div class="card"><b>${done}</b> de ${ev.length} sesiones registradas.<div class="bar" style="margin-top:6px"><i style="width:${ev.length?done/ev.length*100:0}%"></i></div></div>${html}</div>`}
 function vReto(){const t=totals(),mon=addD(TODAY,-((pd(TODAY).getDay()+6)%7)),w=totals(mon,addD(mon,6));const rw=S.cfg.rewards||REWARDS;const nx=rw.find(r=>t.T<r[0]);const pv=[...rw].reverse().find(r=>t.T>=r[0]);const weights=Object.entries(S.days).filter(([,d])=>d.peso).map(([k,d])=>[k,+d.peso]).sort();
  return `<div class="row" style="margin:22px 0 10px"><h2 class="sp" style="margin:0">Reto Leire + Erik</h2><span class="fire" aria-label="Racha de días cumplidos">🔥 ${streak()}</span></div>
- <div class="card"><h3>Tu entrenador</h3><p class="mut">Manda a Claude un resumen de tus comidas, entrenos y kilos para que lo analice. Se comparte como texto: elige Claude o cópialo y pégalo en el chat.</p><div class="row"><button class="pri" data-coach="7">Enviar última semana</button><button class="ghost" data-coach="1">Solo hoy</button></div></div><div class="pts"><div><span class="mut">Leire</span><div class="big">${t.L}</div></div><div><span class="mut">Erik</span><div class="big">${t.E}</div></div><div><span class="mut">Juntos</span><div class="big">${t.T}</div><span class="mut">+${t.B} bonus</span></div></div>
+ <div class="card"><h3>Tu entrenador</h3><p class="mut">Manda a Claude un resumen de tus comidas, entrenos y kilos para que lo analice. Se comparte como texto: elige Claude o cópialo y pégalo en el chat.</p><div class="row"><button class="pri" data-coach="7">Enviar última semana</button><button class="ghost" data-coach="1">Solo hoy</button></div></div>
+ ${syncCard()}<div class="pts"><div><span class="mut">Leire</span><div class="big">${t.L}</div></div><div><span class="mut">Erik</span><div class="big">${t.E}</div></div><div><span class="mut">Juntos</span><div class="big">${t.T}</div><span class="mut">+${t.B} bonus</span></div></div>
  <div class="card"><h3>${nx?"Próxima recompensa: "+esc(nx[1]):"¡Todas las recompensas conseguidas!"}</h3>${nx?`<div class="bar" style="margin:8px 0"><i style="width:${Math.min(100,(t.T-(pv?pv[0]:0))/(nx[0]-(pv?pv[0]:0))*100)}%"></i></div><span class="mut">${t.T} de ${nx[0]} puntos</span>`:""}
  ${rw.map(r=>`<div class="it"><span class="t">${r[0]}</span><div>${esc(r[1])}</div><span>${t.T>=r[0]?"🏆":""}</span></div>`).join("")}</div>
  <div class="card"><h3>Esta semana</h3><p>Leire <b>${w.L}</b> · Erik <b>${w.E}</b>. ${w.L===w.E?"Empate.":(w.L>w.E?"Leire":"Erik")+" elige el plan del sábado."}</p><p class="mut">Racha: ${streak()} días cumplidos seguidos. Un día cuenta si registras al menos 3 de las 4 comidas y, si ese día toca entreno, lo marcas como hecho o plan mínimo.</p></div>
@@ -172,6 +173,9 @@ document.addEventListener("click",async ev=>{const b=ev.target.closest("button,[
  if(ds.ev){openEv(ds.ev);return}
  if(ds.export){exportData();return}
  if(ds.coach){sendCoach(+ds.coach);return}
+ if(ds.sync==="now"){syncSha=null;await syncNow();toast(localStorage.getItem(SYNC_LAST)?"Sincronizado":"No se ha podido sincronizar");return}
+ if(ds.sync==="restore"){syncRestore();return}
+ if(ds.sync==="off"){if(confirm("¿Desactivar la conexión? Se borra la clave de este móvil.")){localStorage.removeItem(SYNC_TOK_KEY);render()}return}
  if(ds.pre!==undefined){const p=PRESETS[ds.pre],f=$("#oform");f.n.value=p[0];f.kcal.value=p[1];f.p.value=p[2];f.c.value=p[3];f.f.value=p[4];return}
  const id=$("#dlgbox").dataset.ev;
  if(ds.wstatus!==undefined&&id){const kg={};for(const i of document.querySelectorAll("[data-kg]"))if(i.value!=="")kg[i.dataset.kg]=+i.value;const e=allEvents().find(x=>x.id===id);const wid=e.date+"_"+e.id;const w=structuredClone(S.wlog[wid]||{date:e.date,ev:e.id,sess:e.sess||e.type});w.ex=w.ex||{};for(const [k,v] of Object.entries(kg))w.ex[k]=Object.assign({},w.ex[k]||{},{kg:v});w.status=ds.wstatus;w.note=($("#wnote")||{}).value||"";w.ts=Date.now();if(!ds.wstatus){delete S.wlog[wid];put();render();return}saveW(wid,w);toast(ds.wstatus==="hecho"?"¡Entreno registrado! +10":"Plan mínimo registrado. +6");return}
@@ -179,6 +183,7 @@ document.addEventListener("click",async ev=>{const b=ev.target.closest("button,[
  if(b.id==="delev"&&id){const e=allEvents().find(x=>x.id===id);S.events[id]=Object.assign({},S.events[id]||{},{deleted:true,date:e.date});put();closeDlg();render();toast("Evento eliminado");return}
 });
 document.addEventListener("submit",ev=>{ev.preventDefault();const f=ev.target;
+ if(f.id==="syncform"){localStorage.setItem(SYNC_REPO_KEY,f.repo.value.trim());localStorage.setItem(SYNC_TOK_KEY,f.tok.value.trim());syncSha=null;document.activeElement?.blur();(async()=>{const g=await fetch("https://api.github.com/repos/"+syncRepo(),{headers:{Authorization:"Bearer "+syncTok(),Accept:"application/vnd.github+json"},cache:"no-store"});if(g.ok){toast("¡Conectado!");await syncNow()}else{localStorage.removeItem(SYNC_TOK_KEY);toast(g.status===404?"No encuentro ese repositorio":"La clave no funciona")}render()})();return}
  if(f.id==="addev"){const id="u"+Date.now().toString(36);const o={date:f.date.value,time:f.time.value,dur:+f.dur.value||0,type:f.type.value,title:f.title.value.trim()};S.events[id]=o;put();selDay=o.date;f.querySelector("button")?.blur();toast("Evento añadido");render();return}
  if(f.id==="edev"){const id=$("#dlgbox").dataset.ev;S.events[id]=Object.assign({},S.events[id]||{},{date:f.date.value,time:f.time.value});put();closeDlg();render();toast("Cambiado");return}
  if(f.id==="oform"){const it={n:f.n.value.trim(),kcal:+f.kcal.value||0,p:+f.p.value||0,c:+f.c.value||0,f:+f.f.value||0};const date=f.dataset.date,k=f.dataset.k;document.activeElement?.blur();closeDlg();saveDay(date,c=>{if(k){c.meals=c.meals||{};const m=c.meals[k]&&c.meals[k].st==="otro"?c.meals[k]:{st:"otro",items:[]};m.items=(m.items||[]).concat(it);c.meals[k]=m}else c.extra=(c.extra||[]).concat(it)});toast("Guardado");return}
@@ -205,6 +210,22 @@ async function exportData(){saveNow();const blob=new Blob([JSON.stringify({app:"
  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove()}
 async function importData(file){try{const j=JSON.parse(await file.text());const d=j.datos||j;if(!d||typeof d!=="object"||!("days" in d))throw 0;if(!confirm("¿Sustituir los datos de este móvil por los de la copia?"))return;for(const k of Object.keys(S))S[k]=d[k]&&typeof d[k]==="object"?d[k]:{};saveNow();render();toast("Copia restaurada")}catch(e){toast("Ese archivo no es una copia válida")}}
 
+// ---------- sincronización privada con GitHub (token solo en este móvil) ----------
+const SYNC_REPO_KEY="planLeire.syncRepo",SYNC_TOK_KEY="planLeire.syncToken",SYNC_LAST="planLeire.syncLast";
+let syncT=null,syncSha=null,syncBusy=false;
+const syncRepo=()=>localStorage.getItem(SYNC_REPO_KEY)||"preireyperikbodos2304/plan-nutri-datos";
+const syncTok=()=>localStorage.getItem(SYNC_TOK_KEY)||"";
+const b64=s=>btoa(unescape(encodeURIComponent(s)));const unb64=s=>decodeURIComponent(escape(atob(s.replace(/\n/g,""))));
+async function gh(path,opt={}){const r=await fetch("https://api.github.com/repos/"+syncRepo()+"/contents/"+path,Object.assign({},opt,{headers:{Authorization:"Bearer "+syncTok(),Accept:"application/vnd.github+json"},cache:"no-store"}));return r}
+async function syncNow(){if(!syncTok()||syncBusy||!navigator.onLine)return;syncBusy=true;try{
+ if(!syncSha){const g=await gh("datos.json");if(g.ok)syncSha=(await g.json()).sha;else if(g.status===401||g.status===403){toast("La clave de sincronización no funciona");return}}
+ const body={message:"Datos "+new Date().toISOString().slice(0,16),content:b64(JSON.stringify({actualizado:new Date().toISOString(),hoy:TODAY,datos:S},null,1))};if(syncSha)body.sha=syncSha;
+ let r=await gh("datos.json",{method:"PUT",body:JSON.stringify(body)});
+ if(r.status===409||r.status===422){syncSha=null;const g=await gh("datos.json");if(g.ok){body.sha=(await g.json()).sha;r=await gh("datos.json",{method:"PUT",body:JSON.stringify(body)})}}
+ if(r.ok){syncSha=(await r.json()).content.sha;localStorage.setItem(SYNC_LAST,new Date().toISOString());if(view==="reto")render()}}catch(e){}finally{syncBusy=false}}
+function scheduleSync(){if(!syncTok())return;clearTimeout(syncT);syncT=setTimeout(syncNow,30000)}
+async function syncRestore(){if(!syncTok())return toast("Primero guarda la clave");try{const g=await gh("datos.json");if(!g.ok)return toast("No hay datos guardados en GitHub");const j=JSON.parse(unb64((await g.json()).content));const d=j.datos||{};if(!confirm("¿Sustituir los datos de este móvil por los guardados en GitHub ("+(j.actualizado||"").slice(0,10)+")?"))return;for(const k of Object.keys(S))S[k]=d[k]&&typeof d[k]==="object"?d[k]:{};saveNow();render();toast("Datos recuperados")}catch(e){toast("No se han podido recuperar")}}
+function syncCard(){const on=!!syncTok(),last=localStorage.getItem(SYNC_LAST);return `<div class="card"><h3>Conexión con tu entrenador</h3>${on?`<p class="mut">Activada. Tus registros se guardan solos en tu repositorio privado <b>${esc(syncRepo())}</b> y Claude los puede leer. ${last?"Última vez: "+esc(new Date(last).toLocaleString("es-ES",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}))+".":""} Las fotos no se suben.</p><div class="row"><button class="pri" data-sync="now">Sincronizar ahora</button><button class="ghost" data-sync="restore">Recuperar desde GitHub</button><button class="ghost" data-sync="off">Desactivar</button></div>`:`<p class="mut">Pega aquí la clave (token) de GitHub. Se queda guardada solo en este móvil.</p><form id="syncform" class="grid2"><input name="repo" value="${esc(syncRepo())}" aria-label="Repositorio privado" style="grid-column:1/-1"><input name="tok" type="password" autocomplete="off" placeholder="github_pat_…" required style="grid-column:1/-1"><button class="pri" style="grid-column:1/-1">Activar</button></form>`}</div>`}
 // ---------- pantalla de bienvenida ----------
 function nextQuote(){const qs=QUOTES.concat(S.cfg.quotes||[]);let st={};try{st=JSON.parse(localStorage.getItem("planLeire.quotes")||"{}")}catch(e){}
  if(!Array.isArray(st.order)||st.order.length!==qs.length||st.pos>=qs.length){const o=[...qs.keys()];for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}if(st.last!=null&&o[0]===st.last&&o.length>1)[o[0],o[1]]=[o[1],o[0]];st={order:o,pos:0}}
@@ -226,6 +247,7 @@ async function loadPlan(){let p=null;try{const r=await fetch("plan.json",{cache:
  showSplash();
  idb=await openIDB();for(const [k,v] of await idbAll())URLS[k]=URL.createObjectURL(v);
  render();
+ setTimeout(syncNow,3000);
  try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
  if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
  // Si la app se queda abierta y cambia el día, refresca "Hoy"
