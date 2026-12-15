@@ -959,24 +959,24 @@
    "rec": "Lo que cenaste el lunes 14 (estimado)."
   },
   "media_fajita": {
-   "n": "Media fajita de pollo con lechuga y tomate",
+   "n": "Media fajita de restaurante (pollo, lechuga y tomate)",
    "m": "comida",
    "ing": [
     [
-     "Tortilla de trigo",
-     "media (30 g)",
-     86,
-     2.5,
-     13.5,
-     2.3
+     "Tortilla de trigo grande de restaurante",
+     "media (45 g)",
+     135,
+     4,
+     22,
+     3.5
     ],
     [
-     "Pollo a la plancha",
-     "media pechuga pequeña (50 g)",
-     55,
-     11.5,
-     0,
-     1
+     "Pollo",
+     "media ración (60 g)",
+     100,
+     15,
+     1,
+     4
     ],
     [
      "Lechuga y tomate",
@@ -987,15 +987,15 @@
      0.1
     ],
     [
-     "Aceite para la plancha",
-     "media cucharadita",
-     22,
+     "Aceite o salsa del restaurante",
+     "1 cucharadita (estimado)",
+     35,
      0,
-     0,
-     2.5
+     0.5,
+     3.8
     ]
    ],
-   "rec": "Media fajita del wrap del lunes, con agua."
+   "rec": "La mitad de la fajita del restaurante, con agua. Valores estimados."
   },
   "merienda_reforzada": {
    "n": "Merienda antes del gym: tostadas con pavo + plátano",

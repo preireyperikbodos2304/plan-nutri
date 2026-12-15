@@ -212,5 +212,5 @@ async function loadPlan(){let p=null;try{const r=await fetch("plan.json",{cache:
  try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
  if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
  // Si la app se queda abierta y cambia el día, refresca "Hoy"
- document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"){const t=ymd(new Date());if(t!==TODAY){TODAY=t;render()}}});
+ document.addEventListener("visibilitychange",async()=>{if(document.visibilityState==="visible"){const t=ymd(new Date());if(t!==TODAY)TODAY=t;const np=await loadPlan();if(np)applyPlan(np);render()}});
 })();
