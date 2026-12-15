@@ -1328,7 +1328,7 @@
    "cinta": true
   },
   "torsoA": {
-   "n": "Torso A: espalda, pecho y hombro",
+   "n": "Torso A: espalda y brazos",
    "ic": "💪",
    "zones": [
     [
@@ -1351,26 +1351,18 @@
        25
       ],
       [
-       "press_pecho",
-       "Press de pecho en máquina",
-       3,
-       "10-12",
-       "60 s",
-       17
-      ],
-      [
-       "press_hombro_maq",
-       "Press de hombro en máquina",
-       3,
-       "10-12",
-       "60 s",
-       12
-      ],
-      [
        "facepull",
        "Face pull en polea",
        3,
        "15",
+       "45 s",
+       0
+      ],
+      [
+       "triceps_polea",
+       "Extensión de tríceps en polea",
+       3,
+       "12-15",
        "45 s",
        0
       ]
@@ -1388,12 +1380,28 @@
        9
       ],
       [
+       "press_pecho_manc",
+       "Press de pecho con mancuernas en banco (pecho)",
+       3,
+       "10-12",
+       "60 s",
+       8
+      ],
+      [
        "laterales",
-       "Elevaciones laterales (pollito)",
+       "Elevaciones laterales (hombro)",
        3,
        "12-15",
        "45 s",
        3
+      ],
+      [
+       "curl",
+       "Curl con mancuernas",
+       3,
+       "12",
+       "45 s",
+       6
       ]
      ]
     ]
@@ -1495,7 +1503,7 @@
    "cinta": true
   },
   "torsoB": {
-   "n": "Torso B + brazos + circuito",
+   "n": "Torso B: espalda, brazos + circuito",
    "ic": "💪",
    "zones": [
     [
@@ -1540,7 +1548,7 @@
      [
       [
        "press_hombro_manc",
-       "Press de hombro con mancuernas, sentada",
+       "Press de hombro con mancuernas, sentada (hombro)",
        3,
        "10",
        "60 s",
@@ -1552,7 +1560,15 @@
        3,
        "12",
        "45 s",
-       0
+       6
+      ],
+      [
+       "curl_martillo",
+       "Curl martillo",
+       3,
+       "12",
+       "45 s",
+       6
       ],
       [
        "fondos",
@@ -1828,6 +1844,92 @@
     ]
    ],
    "extra": "Plan mínimo: 2 vueltas."
+  },
+  "torsoA_libre": {
+   "n": "Torso A (peso libre): espalda y brazos",
+   "ic": "💪",
+   "zones": [
+    [
+     "Espalda",
+     [
+      [
+       "remo_manc",
+       "Remo con mancuerna a una mano",
+       4,
+       "10/lado",
+       "60 s",
+       9
+      ],
+      [
+       "remo_barra",
+       "Remo inclinado con barra",
+       3,
+       "12",
+       "75 s",
+       10
+      ],
+      [
+       "pullover",
+       "Pullover con mancuerna en banco",
+       3,
+       "12",
+       "60 s",
+       6
+      ]
+     ]
+    ],
+    [
+     "Pecho y hombro (1 de cada)",
+     [
+      [
+       "press_pecho_manc",
+       "Press de pecho con mancuernas en banco",
+       3,
+       "10-12",
+       "60 s",
+       8
+      ],
+      [
+       "laterales",
+       "Elevaciones laterales (pollito)",
+       3,
+       "12-15",
+       "45 s",
+       3
+      ]
+     ]
+    ],
+    [
+     "Brazos",
+     [
+      [
+       "curl",
+       "Curl con mancuernas",
+       3,
+       "12",
+       "45 s",
+       6
+      ],
+      [
+       "curl_martillo",
+       "Curl martillo",
+       3,
+       "12",
+       "45 s",
+       6
+      ],
+      [
+       "triceps_manc",
+       "Extensión de tríceps por encima de la cabeza con mancuerna",
+       3,
+       "12",
+       "45 s",
+       6
+      ]
+     ]
+    ]
+   ],
+   "cinta": true
   }
  },
  "runLevels": {
@@ -2040,7 +2142,7 @@
    "17:30",
    75,
    "gym",
-   "torsoA"
+   "torsoA_libre"
   ],
   [
    "t03",
