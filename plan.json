@@ -1098,6 +1098,45 @@
     ]
    ],
    "rec": "Las lentejas que tocaban de comida, ahora de cena después del gym: 1 plato hondo lleno. De postre, el skyr."
+  },
+  "merienda_ligera": {
+   "n": "Tostada con jamón serrano y queso batido + mandarina",
+   "m": "merienda",
+   "ing": [
+    [
+     "Tostada del Lidl",
+     "1 ud",
+     38,
+     1.2,
+     5.8,
+     1
+    ],
+    [
+     "Jamón serrano sin tocino",
+     "3 lonchas finas (30 g)",
+     60,
+     9.5,
+     0,
+     2.5
+    ],
+    [
+     "Queso fresco batido 0 %",
+     "3 cucharadas (100 g)",
+     46,
+     8,
+     3.5,
+     0.2
+    ],
+    [
+     "Mandarina",
+     "1 ud",
+     35,
+     0.5,
+     9,
+     0.1
+    ]
+   ],
+   "rec": "Sobre las 16:45. Si después del gym tienes hambre, puedes tomarte 1 plátano (opcional, unas 105 kcal)."
   }
  },
  "week": {
@@ -1197,7 +1236,7 @@
   },
   "2026-12-15": {
    "comida": "media_fajita",
-   "merienda": "merienda_reforzada",
+   "merienda": "merienda_ligera",
    "cena": "lentejas_cena"
   }
  },
