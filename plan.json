@@ -78,16 +78,16 @@
    "rec": "Tu desayuno de siempre. Si un día puedes, pon 2 lonchas de pavo encima de la tostada (+30 kcal, +6 g de proteína)."
   },
   "pollo_horno": {
-   "n": "Pollo al horno con calabacín, berenjena y pimientos",
+   "n": "Pollo al horno con calabacín, berenjena y pimientos + huevo duro",
    "m": "comida",
    "ing": [
     [
      "Pechuga de pollo",
-     "250 g",
-     275,
-     57.5,
+     "200 g",
+     220,
+     46.0,
      0.0,
-     5.0
+     4.0
     ],
     [
      "Calabacín y berenjena",
@@ -128,6 +128,14 @@
      0.5,
      9,
      0.1
+    ],
+    [
+     "Huevo duro",
+     "1 ud",
+     75,
+     6.5,
+     0.5,
+     5
     ]
    ],
    "rec": "Bandeja: pollo, calabacín y berenjena en rodajas, pimiento y cebolla en tiras, ajo, pimentón, orégano, sal y el aceite. 35-40 min a 200 °C. Haz 2-3 raciones para táper."
@@ -161,12 +169,20 @@
      0.4
     ],
     [
+     "Huevo duro picado",
+     "1 ud",
+     75,
+     6.5,
+     0.5,
+     5
+    ],
+    [
      "Pollo a dados",
-     "150 g",
-     165,
-     34.5,
+     "100 g",
+     110,
+     23.0,
      0.0,
-     3.0
+     2.0
     ],
     [
      "Aceite de oliva virgen extra",
@@ -1081,12 +1097,20 @@
      0.4
     ],
     [
+     "Huevo duro picado",
+     "1 ud",
+     75,
+     6.5,
+     0.5,
+     5
+    ],
+    [
      "Pollo a dados",
-     "1 pechuga pequeña a dados (150 g)",
-     165,
-     34.5,
+     "media pechuga pequeña a dados (100 g)",
+     110,
+     23.0,
      0.0,
-     3.0
+     2.0
     ],
     [
      "Aceite de oliva virgen extra",
