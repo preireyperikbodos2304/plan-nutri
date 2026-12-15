@@ -1846,7 +1846,7 @@
    "extra": "Plan mínimo: 2 vueltas."
   },
   "torsoA_libre": {
-   "n": "Torso A (peso libre): espalda y brazos",
+   "n": "Torso A (solo mancuernas): espalda y brazos",
    "ic": "💪",
    "zones": [
     [
@@ -1854,23 +1854,23 @@
      [
       [
        "remo_manc",
-       "Remo con mancuerna a una mano",
+       "Remo con mancuerna a una mano (apoyada en una silla o inclinada)",
        4,
        "10/lado",
        "60 s",
        9
       ],
       [
-       "remo_barra",
-       "Remo inclinado con barra",
+       "remo_2manc",
+       "Remo inclinado de pie con 2 mancuernas",
        3,
        "12",
        "75 s",
-       10
+       7
       ],
       [
        "pullover",
-       "Pullover con mancuerna en banco",
+       "Pullover con mancuerna tumbada en el suelo",
        3,
        "12",
        "60 s",
@@ -1882,8 +1882,8 @@
      "Pecho y hombro (1 de cada)",
      [
       [
-       "press_pecho_manc",
-       "Press de pecho con mancuernas en banco",
+       "floor_press",
+       "Press de pecho con mancuernas tumbada en el suelo",
        3,
        "10-12",
        "60 s",
