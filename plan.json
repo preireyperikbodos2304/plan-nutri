@@ -2280,51 +2280,74 @@
    "ic": "🍑",
    "zones": [
     [
-     "Calentamiento 3 min · luego superseries sin descanso entre los dos ejercicios",
+     "Superserie 1 (máquinas)",
      [
       [
        "hip_thrust",
        "Hip thrust en máquina",
        4,
        "10",
-       "60 s",
+       "—",
        0
       ],
       [
+       "patada_polea",
+       "Patada de glúteo en polea",
+       4,
+       "12/pierna",
+       "60 s",
+       0
+      ]
+     ]
+    ],
+    [
+     "Superserie 2 (máquinas)",
+     [
+      [
+       "abduccion",
+       "Abducción en máquina",
+       3,
+       "15",
+       "—",
+       0
+      ],
+      [
+       "curl_fem",
+       "Curl femoral",
+       3,
+       "12",
+       "60 s",
+       20
+      ]
+     ]
+    ],
+    [
+     "Superserie 3 (peso libre)",
+     [
+      [
        "bulgara",
-       "Superserie A: Sentadilla búlgara",
+       "Sentadilla búlgara con mancuernas",
        3,
        "10/pierna",
        "—",
        8
       ],
       [
-       "abduccion",
-       "Superserie A: Abducción en máquina",
-       3,
-       "15",
-       "60 s",
-       0
-      ],
-      [
-       "curl_fem",
-       "Superserie B: Curl femoral",
+       "goblet_sumo",
+       "Sentadilla goblet sumo",
        3,
        "12",
-       "—",
-       20
-      ],
-      [
-       "patada_polea",
-       "Superserie B: Patada de glúteo en polea",
-       3,
-       "12/pierna",
        "60 s",
-       0
-      ],
+       11
+      ]
+     ]
+    ],
+    [
+     "Superserie 4 (core)",
+     [
       [
        "plancha",
-       "Superserie C: Plancha",
+       "Plancha",
        3,
        "30 s",
        "—",
@@ -2332,7 +2355,7 @@
       ],
       [
        "elev_piernas",
-       "Superserie C: Elevaciones de piernas",
+       "Elevaciones de piernas",
        3,
        "12",
        "45 s",
@@ -2342,7 +2365,7 @@
     ]
    ],
    "cinta": false,
-   "extra": "Sin cardio al final hoy."
+   "extra": "Calienta 3 min. Haz los dos ejercicios de cada superserie seguidos y descansa al acabar el segundo. Sin cardio al final hoy."
   }
  },
  "runLevels": {
