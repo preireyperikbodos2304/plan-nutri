@@ -2280,49 +2280,28 @@
    "ic": "🍑",
    "zones": [
     [
-     "Superserie 1 (máquinas)",
+     "Máquinas (series normales)",
      [
       [
        "hip_thrust",
        "Hip thrust en máquina",
        4,
        "10",
-       "—",
-       0
-      ],
-      [
-       "patada_polea",
-       "Patada de glúteo en polea",
-       4,
-       "12/pierna",
        "60 s",
        0
-      ]
-     ]
-    ],
-    [
-     "Superserie 2 (máquinas)",
-     [
+      ],
       [
        "abduccion",
        "Abducción en máquina",
        3,
        "15",
-       "—",
+       "45 s",
        0
-      ],
-      [
-       "curl_fem",
-       "Curl femoral",
-       3,
-       "12",
-       "60 s",
-       20
       ]
      ]
     ],
     [
-     "Superserie 3 (peso libre)",
+     "Superserie 1 (peso libre)",
      [
       [
        "bulgara",
@@ -2343,7 +2322,28 @@
      ]
     ],
     [
-     "Superserie 4 (core)",
+     "Superserie 2 (peso libre)",
+     [
+      [
+       "patada_cuadrupedia",
+       "Patada de glúteo en cuadrupedia",
+       3,
+       "15/pierna",
+       "—",
+       0
+      ],
+      [
+       "puente_1p",
+       "Puente de glúteo a una pierna",
+       3,
+       "12/pierna",
+       "45 s",
+       0
+      ]
+     ]
+    ],
+    [
+     "Superserie 3 (core)",
      [
       [
        "plancha",
@@ -2365,7 +2365,7 @@
     ]
    ],
    "cinta": false,
-   "extra": "Calienta 3 min. Haz los dos ejercicios de cada superserie seguidos y descansa al acabar el segundo. Sin cardio al final hoy."
+   "extra": "Calienta 3 min. Máquinas en series normales; en las superseries haz los dos ejercicios seguidos y descansa al acabar el segundo. Sin cardio al final hoy."
   }
  },
  "runLevels": {
