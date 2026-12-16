@@ -1328,7 +1328,7 @@
    "rec": ""
   },
   "arroz_verduras_16": {
-   "n": "Arroz con soja + revuelto de 2 huevos con verduras",
+   "n": "Arroz con soja + revuelto de 2 huevos con verduras + skyr",
    "m": "comida",
    "ing": [
     [
@@ -1394,30 +1394,22 @@
      0.6,
      0.5,
      0
-    ]
-   ],
-   "rec": "Lo que comiste el miércoles 16 (estimado a partir de tu foto)."
-  },
-  "merienda_16": {
-   "n": "Skyr con manzana + 1 tostada con pavo",
-   "m": "merienda",
-   "ing": [
+    ],
     [
-     "Skyr natural",
+     "Skyr natural (postre)",
      "1 tarrina grande (200 g)",
      126,
      22,
      8,
      0.4
-    ],
-    [
-     "Manzana con canela",
-     "1 mediana (150 g)",
-     78,
-     0.5,
-     21,
-     0.3
-    ],
+    ]
+   ],
+   "rec": "Lo que comiste el miércoles 16 (estimado a partir de tu foto)."
+  },
+  "merienda_16": {
+   "n": "1 tostada con jamón serrano",
+   "m": "merienda",
+   "ing": [
     [
      "Tostada del Lidl",
      "1 ud",
@@ -1427,15 +1419,15 @@
      1
     ],
     [
-     "Pechuga de pavo",
-     "3 lonchas (45 g)",
-     45,
-     9,
-     0.8,
-     0.8
+     "Jamón serrano sin tocino",
+     "3 lonchas finas (30 g)",
+     60,
+     9.5,
+     0,
+     2.5
     ]
    ],
-   "rec": "Para recuperar proteína, que la comida ha ido corta."
+   "rec": ""
   },
   "salmon_16": {
    "n": "Salmón con judías verdes y calabacín + huevo duro",
