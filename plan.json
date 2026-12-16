@@ -1328,7 +1328,7 @@
    "rec": ""
   },
   "arroz_verduras_16": {
-   "n": "Arroz con soja + revuelto de 2 huevos con verduras + skyr",
+   "n": "Arroz con soja + revuelto de 2 huevos con verduras",
    "m": "comida",
    "ing": [
     [
@@ -1394,22 +1394,30 @@
      0.6,
      0.5,
      0
-    ],
-    [
-     "Skyr natural (postre)",
-     "1 tarrina grande (200 g)",
-     126,
-     22,
-     8,
-     0.4
     ]
    ],
    "rec": "Lo que comiste el miércoles 16 (estimado a partir de tu foto)."
   },
   "merienda_16": {
-   "n": "1 tostada con jamón serrano",
+   "n": "Café con leche de avena + 1 tostada con pavo",
    "m": "merienda",
    "ing": [
+    [
+     "Bebida de avena sin azúcar",
+     "200 ml",
+     80,
+     0.6,
+     13,
+     3
+    ],
+    [
+     "Café",
+     "1 taza",
+     2,
+     0,
+     0,
+     0
+    ],
     [
      "Tostada del Lidl",
      "1 ud",
@@ -1419,18 +1427,18 @@
      1
     ],
     [
-     "Jamón serrano sin tocino",
-     "3 lonchas finas (30 g)",
-     60,
-     9.5,
-     0,
-     2.5
+     "Pechuga de pavo",
+     "3 lonchas (45 g)",
+     45,
+     9,
+     0.8,
+     0.8
     ]
    ],
-   "rec": ""
+   "rec": "Merienda con Erik."
   },
   "salmon_16": {
-   "n": "Salmón con judías verdes y calabacín + huevo duro",
+   "n": "Salmón con judías verdes y calabacín + huevo con claras",
    "m": "cena",
    "ing": [
     [
@@ -1459,18 +1467,18 @@
     ],
     [
      "Queso fresco batido 0 % (postre, con canela)",
-     "100 g",
-     46,
-     8.0,
-     3.5,
-     0.2
+     "1 tarrina (200 g)",
+     92,
+     16,
+     7,
+     0.4
     ],
     [
-     "Huevo duro",
-     "1 ud",
-     75,
-     6.5,
-     0.5,
+     "Huevo + 2 claras (revuelto o tortilla)",
+     "1 ud + 2 claras",
+     109,
+     13.7,
+     0.9,
      5
     ]
    ],
