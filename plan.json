@@ -1328,16 +1328,16 @@
    "rec": ""
   },
   "arroz_verduras_16": {
-   "n": "Arroz con verduras salteadas y 2 huevos",
+   "n": "Arroz con soja + revuelto de 2 huevos con verduras",
    "m": "comida",
    "ing": [
     [
      "Arroz (en crudo)",
-     "1/4 de vaso (58 g)",
-     203,
-     4.2,
-     45.2,
-     0.4
+     "casi medio vaso menos 2 cucharadas (75 g)",
+     263,
+     5.4,
+     58.5,
+     0.5
     ],
     [
      "Calabacín",
@@ -1372,15 +1372,31 @@
      0.1
     ],
     [
-     "Huevos",
+     "Huevos revueltos con las verduras",
      "2 ud",
      150,
      13,
      1,
      10
+    ],
+    [
+     "Aceite para saltear",
+     "1 cucharadita (estimado, 5 g)",
+     44,
+     0,
+     0,
+     5
+    ],
+    [
+     "Salsa de soja",
+     "1 chorrito (10 ml)",
+     6,
+     0.6,
+     0.5,
+     0
     ]
    ],
-   "rec": "Lo que comiste el miércoles 16 (estimado, sin aceite)."
+   "rec": "Lo que comiste el miércoles 16 (estimado a partir de tu foto)."
   },
   "merienda_16": {
    "n": "Skyr con manzana + 1 tostada con pavo",
