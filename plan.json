@@ -2274,6 +2274,75 @@
     ]
    ],
    "cinta": true
+  },
+  "gluteo_expres": {
+   "n": "Glúteo exprés (30 min)",
+   "ic": "🍑",
+   "zones": [
+    [
+     "Calentamiento 3 min · luego superseries sin descanso entre los dos ejercicios",
+     [
+      [
+       "hip_thrust",
+       "Hip thrust en máquina",
+       4,
+       "10",
+       "60 s",
+       0
+      ],
+      [
+       "bulgara",
+       "Superserie A: Sentadilla búlgara",
+       3,
+       "10/pierna",
+       "—",
+       8
+      ],
+      [
+       "abduccion",
+       "Superserie A: Abducción en máquina",
+       3,
+       "15",
+       "60 s",
+       0
+      ],
+      [
+       "curl_fem",
+       "Superserie B: Curl femoral",
+       3,
+       "12",
+       "—",
+       20
+      ],
+      [
+       "patada_polea",
+       "Superserie B: Patada de glúteo en polea",
+       3,
+       "12/pierna",
+       "60 s",
+       0
+      ],
+      [
+       "plancha",
+       "Superserie C: Plancha",
+       3,
+       "30 s",
+       "—",
+       0
+      ],
+      [
+       "elev_piernas",
+       "Superserie C: Elevaciones de piernas",
+       3,
+       "12",
+       "45 s",
+       0
+      ]
+     ]
+    ]
+   ],
+   "cinta": false,
+   "extra": "Sin cardio al final hoy."
   }
  },
  "runLevels": {
@@ -2491,10 +2560,10 @@
   [
    "t03",
    "2026-12-16",
-   "15:30",
-   75,
+   "13:50",
+   30,
    "gym",
-   "gluteo"
+   "gluteo_expres"
   ],
   [
    "t04",
@@ -2879,6 +2948,30 @@
    195,
    "otro",
    "Trabajo"
+  ],
+  [
+   "h1",
+   "2026-12-16",
+   "14:50",
+   0,
+   "otro",
+   "Salir de casa hacia Sant Joan de Déu"
+  ],
+  [
+   "h2",
+   "2026-12-16",
+   "15:30",
+   180,
+   "otro",
+   "Voluntariado en el Hospital Sant Joan de Déu"
+  ],
+  [
+   "h3",
+   "2026-12-16",
+   "18:30",
+   45,
+   "otro",
+   "Merienda con Erik"
   ]
  ],
  "rewards": [
