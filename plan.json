@@ -1303,6 +1303,170 @@
     ]
    ],
    "rec": "Lo que cenaste el martes 15 (estimado)."
+  },
+  "solo_cafe": {
+   "n": "Solo café con leche de avena",
+   "m": "desayuno",
+   "ing": [
+    [
+     "Bebida de avena sin azúcar",
+     "200 ml",
+     80,
+     0.6,
+     13,
+     3
+    ],
+    [
+     "Café",
+     "1 taza",
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "rec": ""
+  },
+  "arroz_verduras_16": {
+   "n": "Arroz con verduras salteadas y atún",
+   "m": "comida",
+   "ing": [
+    [
+     "Arroz (en crudo)",
+     "1/4 de vaso (58 g)",
+     203,
+     4.2,
+     45.2,
+     0.4
+    ],
+    [
+     "Calabacín",
+     "5 rodajas finas (25 g)",
+     4,
+     0.3,
+     0.6,
+     0.1
+    ],
+    [
+     "Champiñón",
+     "1 ud (20 g)",
+     4,
+     0.6,
+     0.1,
+     0.1
+    ],
+    [
+     "Pimiento verde y rojo",
+     "10 tiras finas (45 g)",
+     12,
+     0.4,
+     2.3,
+     0.1
+    ],
+    [
+     "Zanahoria",
+     "un trozo de 5-6 cm (30 g)",
+     12,
+     0.3,
+     2.7,
+     0.1
+    ],
+    [
+     "Atún al natural",
+     "1 lata escurrida (80 g)",
+     85,
+     19.5,
+     0,
+     0.8
+    ]
+   ],
+   "rec": "Lo que comiste el miércoles 16 (estimado, sin aceite)."
+  },
+  "merienda_16": {
+   "n": "Skyr con manzana + 1 tostada con pavo",
+   "m": "merienda",
+   "ing": [
+    [
+     "Skyr natural",
+     "1 tarrina grande (200 g)",
+     126,
+     22,
+     8,
+     0.4
+    ],
+    [
+     "Manzana con canela",
+     "1 mediana (150 g)",
+     78,
+     0.5,
+     21,
+     0.3
+    ],
+    [
+     "Tostada del Lidl",
+     "1 ud",
+     38,
+     1.2,
+     5.8,
+     1
+    ],
+    [
+     "Pechuga de pavo",
+     "3 lonchas (45 g)",
+     45,
+     9,
+     0.8,
+     0.8
+    ]
+   ],
+   "rec": "Para recuperar proteína, que la comida ha ido corta."
+  },
+  "salmon_16": {
+   "n": "Salmón con judías verdes y calabacín + huevo duro",
+   "m": "cena",
+   "ing": [
+    [
+     "Salmón",
+     "170 g",
+     354,
+     34.0,
+     0.0,
+     22.6
+    ],
+    [
+     "Judías verdes",
+     "200 g",
+     62,
+     3.6,
+     10,
+     0.4
+    ],
+    [
+     "Calabacín a la plancha",
+     "150 g",
+     26,
+     1.8,
+     3.4,
+     0.4
+    ],
+    [
+     "Queso fresco batido 0 % (postre, con canela)",
+     "100 g",
+     46,
+     8.0,
+     3.5,
+     0.2
+    ],
+    [
+     "Huevo duro",
+     "1 ud",
+     75,
+     6.5,
+     0.5,
+     5
+    ]
+   ],
+   "rec": "Salmón al horno 12-15 min a 200 °C con limón y eneldo. Judías verdes al vapor y calabacín a la plancha."
   }
  },
  "week": {
@@ -1404,6 +1568,12 @@
    "comida": "media_fajita",
    "merienda": "merienda_ligera",
    "cena": "cena_15"
+  },
+  "2026-12-16": {
+   "desayuno": "solo_cafe",
+   "comida": "arroz_verduras_16",
+   "merienda": "merienda_16",
+   "cena": "salmon_16"
   }
  },
  "sessions": {
