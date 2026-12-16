@@ -236,6 +236,15 @@ function hideSplash(){clearTimeout(splashT);const el=$("#splash");el.classList.a
 $("#splash").addEventListener("click",e=>{e.stopPropagation();hideSplash()});
 let hiddenAt=0;document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")hiddenAt=Date.now();else if(hiddenAt&&Date.now()-hiddenAt>5*60*1000&&QUOTES)showSplash()});
 // ---------- arranque ----------
+// Registros que Claude añade desde plan.json (se aplican una sola vez por id, sin borrar lo que ya hay)
+function applyPatches(p){const done=new Set(S.cfg.patchesDone||[]);let ch=false;for(const pt of p.patches||[]){if(!pt.id||done.has(pt.id))continue;const date=pt.date;const d=S.days[date]=S.days[date]||{};
+ if(pt.pasos)d.pasos=true;if(pt.revision)d.revision=true;if(pt.peso)d.peso=pt.peso;
+ for(const k of pt.meals||[]){d.meals=d.meals||{};if(!(d.meals[k]&&d.meals[k].st))d.meals[k]=Object.assign({},d.meals[k]||{},{st:"plan"})}
+ if(pt.supps){d.supps=d.supps||{};for(const s of supps())d.supps[s.k]=true}
+ for(const k of pt.erik||[]){d.erik=d.erik||{};d.erik[k]=true}
+ for(const ev of pt.workouts||[]){const wid=date+"_"+ev;const w=S.wlog[wid]||{date,ev};if(!w.status)w.status="hecho";S.wlog[wid]=w}
+ done.add(pt.id);ch=true}
+ if(ch){S.cfg.patchesDone=[...done];saveNow();if(typeof scheduleSync==="function")scheduleSync()}}
 function applyPlan(p){TARGET=p.target;DISHES=p.dishes;WEEK=p.week;MENU_OVR=p.menuOverrides||{};MEAL_TIMES=p.mealTimes;SUPPS=p.supps;SESS=p.sessions;LEVELS=p.runLevels;CINTA_PROT=p.cintaProtocol||"";ASMA=p.asthmaNote||"";EV=p.events;REWARDS=p.rewards;QUOTES=p.quotes;PRESETS=p.presets||[]}
 async function loadPlan(){let p=null;try{const r=await fetch("plan.json",{cache:"no-cache"});if(r.ok){p=await r.json();localStorage.setItem(LS_PLAN,JSON.stringify(p))}}catch(e){}
  if(!p){try{p=JSON.parse(localStorage.getItem(LS_PLAN)||"null")}catch(e){}}return p}
@@ -243,7 +252,7 @@ async function loadPlan(){let p=null;try{const r=await fetch("plan.json",{cache:
  loadData();
  {const h=new Date().toLocaleDateString("es-ES",{weekday:"long",day:"numeric",month:"long"});$("#hdate").textContent=h.charAt(0).toUpperCase()+h.slice(1)}
  const p=await loadPlan();if(!p){$("#view").innerHTML='<div class="warn">No se ha podido cargar el plan. Abre la app con internet una vez.</div>';return}
- applyPlan(p);
+ applyPlan(p);applyPatches(p);
  showSplash();
  idb=await openIDB();for(const [k,v] of await idbAll())URLS[k]=URL.createObjectURL(v);
  render();
@@ -251,5 +260,5 @@ async function loadPlan(){let p=null;try{const r=await fetch("plan.json",{cache:
  try{if(navigator.storage&&navigator.storage.persist)navigator.storage.persist()}catch(e){}
  if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
  // Si la app se queda abierta y cambia el día, refresca "Hoy"
- document.addEventListener("visibilitychange",async()=>{if(document.visibilityState==="visible"){const t=ymd(new Date());if(t!==TODAY)TODAY=t;const np=await loadPlan();if(np)applyPlan(np);render()}});
+ document.addEventListener("visibilitychange",async()=>{if(document.visibilityState==="visible"){const t=ymd(new Date());if(t!==TODAY)TODAY=t;const np=await loadPlan();if(np){applyPlan(np);applyPatches(np)}render()}});
 })();

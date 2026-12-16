@@ -3015,5 +3015,43 @@
    45,
    35
   ]
+ ],
+ "patches": [
+  {
+   "id": "2026-12-14-a",
+   "date": "2026-12-14",
+   "pasos": true,
+   "meals": [
+    "desayuno",
+    "comida",
+    "merienda",
+    "cena"
+   ],
+   "erik": [
+    "entreno",
+    "comida"
+   ],
+   "workouts": [
+    "t01"
+   ]
+  },
+  {
+   "id": "2026-12-15-a",
+   "date": "2026-12-15",
+   "pasos": true,
+   "meals": [
+    "desayuno",
+    "comida",
+    "merienda",
+    "cena"
+   ],
+   "erik": [
+    "entreno",
+    "comida"
+   ],
+   "workouts": [
+    "t02"
+   ]
+  }
  ]
 }
