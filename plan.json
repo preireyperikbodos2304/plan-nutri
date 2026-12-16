@@ -1328,7 +1328,7 @@
    "rec": ""
   },
   "arroz_verduras_16": {
-   "n": "Arroz con verduras salteadas y atún",
+   "n": "Arroz con verduras salteadas y 2 huevos",
    "m": "comida",
    "ing": [
     [
@@ -1372,12 +1372,12 @@
      0.1
     ],
     [
-     "Atún al natural",
-     "1 lata escurrida (80 g)",
-     85,
-     19.5,
-     0,
-     0.8
+     "Huevos",
+     "2 ud",
+     150,
+     13,
+     1,
+     10
     ]
    ],
    "rec": "Lo que comiste el miércoles 16 (estimado, sin aceite)."
