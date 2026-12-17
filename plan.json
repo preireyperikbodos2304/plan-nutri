@@ -2519,7 +2519,8 @@
     ]
    ],
    "cinta": false,
-   "extra": "Sesión corta de hoy: unos 32 min en total."
+   "extra": "Sesión corta de hoy: unos 32 min en total.",
+   "simple": true
   }
  },
  "runLevels": {
