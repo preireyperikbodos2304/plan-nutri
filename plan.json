@@ -1483,6 +1483,69 @@
     ]
    ],
    "rec": "Salmón al horno 12-15 min a 200 °C con limón y eneldo. Judías verdes al vapor y calabacín a la plancha."
+  },
+  "pasta_pavo_17": {
+   "n": "Espaguetis con pavo, tomate y calabacín + tomate con cottage",
+   "m": "comida",
+   "ing": [
+    [
+     "Espaguetis normales (en crudo)",
+     "50 g (un manojo del grosor de una moneda de 2 €)",
+     179,
+     6.3,
+     36,
+     0.8
+    ],
+    [
+     "Pavo picado",
+     "120 g",
+     144,
+     25.6,
+     0,
+     4
+    ],
+    [
+     "Tomate triturado natural",
+     "150 g",
+     35,
+     1.5,
+     6,
+     0.2
+    ],
+    [
+     "Calabacín",
+     "150 g",
+     25,
+     1.8,
+     3.5,
+     0.3
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "5 g",
+     44,
+     0,
+     0,
+     5
+    ],
+    [
+     "Tomate natural",
+     "5 rodajas (100 g)",
+     18,
+     0.9,
+     3.5,
+     0.2
+    ],
+    [
+     "Queso cottage",
+     "3 cucharadas (75 g)",
+     74,
+     8.3,
+     2.6,
+     3.2
+    ]
+   ],
+   "rec": "Espaguetis normales (50 g en crudo) con el pavo, el calabacín y el tomate. Al lado, 5 rodajas de tomate con 3 cucharadas de cottage. Hoy sin queso rallado ni fruta de postre."
   }
  },
  "week": {
@@ -1578,7 +1641,8 @@
    "cena": "media_fajita"
   },
   "2026-12-17": {
-   "cena": "merluza"
+   "cena": "merluza",
+   "comida": "pasta_pavo_17"
   },
   "2026-12-15": {
    "comida": "media_fajita",
