@@ -2447,6 +2447,79 @@
    ],
    "cinta": false,
    "extra": "Calienta 3 min. Máquinas en series normales; en las superseries haz los dos ejercicios seguidos y descansa al acabar el segundo. Sin cardio al final hoy."
+  },
+  "cardio_expres": {
+   "n": "Caminar-correr + core exprés (32 min)",
+   "ic": "🏃‍♀️",
+   "zones": [
+    [
+     "Cardio en cinta (24 min)",
+     [
+      [
+       "calent",
+       "Calentamiento caminando rápido",
+       1,
+       "3 min",
+       "—",
+       0,
+       "Cinta llana o al 1 %, a 5-5,5 km/h."
+      ],
+      [
+       "intervalos",
+       "Intervalos: 1 min trote + 2 min caminar",
+       7,
+       "3 min por ronda",
+       "—",
+       0,
+       "7 rondas seguidas (21 min). Trote a ritmo en el que puedas hablar. Asma: si notas pitos u opresión, camina."
+      ]
+     ]
+    ],
+    [
+     "Core (6 min, 2 vueltas seguidas)",
+     [
+      [
+       "plancha",
+       "Plancha",
+       2,
+       "30 s",
+       "—",
+       0
+      ],
+      [
+       "dead_bug",
+       "Bicho muerto (dead bug)",
+       2,
+       "10/lado",
+       "—",
+       0
+      ],
+      [
+       "puente",
+       "Puente de glúteo",
+       2,
+       "15",
+       "30 s",
+       0
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "estir",
+       "Estiramientos",
+       1,
+       "2 min",
+       "—",
+       0
+      ]
+     ]
+    ]
+   ],
+   "cinta": false,
+   "extra": "Sesión corta de hoy: unos 32 min en total."
   }
  },
  "runLevels": {
@@ -2673,9 +2746,9 @@
    "t04",
    "2026-12-17",
    "15:30",
-   45,
-   "cardio",
-   1
+   32,
+   "gym",
+   "cardio_expres"
   ],
   [
    "t05",
