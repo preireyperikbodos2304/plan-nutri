@@ -1185,10 +1185,10 @@
     [
      "Queso cottage",
      "4 cucharadas (100 g)",
-     98,
-     11,
-     3.4,
-     4.3
+     62,
+     12.0,
+     2.0,
+     0.4
     ],
     [
      "Pollo a la plancha",
@@ -1539,10 +1539,10 @@
     [
      "Queso cottage",
      "3 cucharadas (75 g)",
-     74,
-     8.3,
-     2.6,
-     3.2
+     46,
+     9.0,
+     1.5,
+     0.3
     ],
     [
      "Fruta de postre: 1 manzana o 2 mandarinas",
@@ -3211,6 +3211,13 @@
    32,
    45,
    35
+  ],
+  [
+   "Cottage Aldi (100 g)",
+   62,
+   12,
+   2,
+   0.4
   ]
  ],
  "patches": [
