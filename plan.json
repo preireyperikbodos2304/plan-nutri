@@ -1554,6 +1554,53 @@
     ]
    ],
    "rec": "Espaguetis normales (50 g en crudo) con 1 lata de atún al natural, el calabacín y el tomate. Al lado, 5 rodajas de tomate con 3 cucharadas de cottage."
+  },
+  "merienda_17": {
+   "n": "Bocadillo mini de pavo y queso + café con leche",
+   "m": "merienda",
+   "ing": [
+    [
+     "Pan de barra",
+     "bocadillo mini de 15 cm (60 g)",
+     165,
+     5.5,
+     33,
+     1
+    ],
+    [
+     "Pavo",
+     "2-3 lonchas (40 g)",
+     40,
+     8,
+     0.7,
+     0.7
+    ],
+    [
+     "Queso en lonchas",
+     "1-2 lonchas (25 g)",
+     85,
+     6,
+     0,
+     6.5
+    ],
+    [
+     "Bebida de avena sin azúcar",
+     "200 ml",
+     80,
+     0.6,
+     13,
+     3
+    ],
+    [
+     "Café",
+     "1 taza",
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "rec": "Lo que merendaste el jueves 17 (estimado)."
   }
  },
  "week": {
@@ -1650,7 +1697,8 @@
   },
   "2026-12-17": {
    "cena": "merluza",
-   "comida": "pasta_pavo_17"
+   "comida": "pasta_pavo_17",
+   "merienda": "merienda_17"
   },
   "2026-12-15": {
    "comida": "media_fajita",
