@@ -1601,6 +1601,53 @@
     ]
    ],
    "rec": "Lo que merendaste el jueves 17 (estimado)."
+  },
+  "cena_17": {
+   "n": "Tomate con cottage y aguacate + tostada de pan rústico con queso de oveja",
+   "m": "cena",
+   "ing": [
+    [
+     "Tomate natural",
+     "1 tomate mediano-grande (180 g)",
+     32,
+     1.6,
+     6.3,
+     0.4
+    ],
+    [
+     "Queso cottage (Aldi)",
+     "2 cucharadas (50 g)",
+     31,
+     6,
+     1,
+     0.2
+    ],
+    [
+     "Aguacate",
+     "1 muy pequeño, sin piel ni hueso (90 g)",
+     144,
+     1.8,
+     1.6,
+     13.2
+    ],
+    [
+     "Pan rústico",
+     "1 rebanada de media barra de Viena (40 g)",
+     105,
+     3.5,
+     21,
+     0.6
+    ],
+    [
+     "Queso de oveja",
+     "4-5 lonchitas finas (30 g)",
+     115,
+     7.5,
+     0.2,
+     9.5
+    ]
+   ],
+   "rec": "Lo que cenaste el jueves 17 (estimado)."
   }
  },
  "week": {
@@ -1696,7 +1743,7 @@
    "cena": "media_fajita"
   },
   "2026-12-17": {
-   "cena": "merluza",
+   "cena": "cena_17",
    "comida": "pasta_pavo_17",
    "merienda": "merienda_17"
   },
