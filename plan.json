@@ -1485,7 +1485,7 @@
    "rec": "Salmón al horno 12-15 min a 200 °C con limón y eneldo. Judías verdes al vapor y calabacín a la plancha."
   },
   "pasta_pavo_17": {
-   "n": "Espaguetis con atún, tomate y calabacín + tomate con cottage + fruta",
+   "n": "Espaguetis con atún, tomate y calabacín + ensalada de tomate con cottage",
    "m": "comida",
    "ing": [
     [
@@ -1530,27 +1530,27 @@
     ],
     [
      "Tomate natural",
-     "5 rodajas (100 g)",
-     18,
-     0.9,
-     3.5,
+     "1 tomate mediano-grande (180 g)",
+     32,
+     1.6,
+     6.3,
+     0.4
+    ],
+    [
+     "Queso cottage (Aldi)",
+     "2 cucharadas (50 g)",
+     31,
+     6,
+     1,
      0.2
     ],
     [
-     "Queso cottage",
-     "3 cucharadas (75 g)",
-     46,
-     9.0,
-     1.5,
-     0.3
-    ],
-    [
-     "Fruta de postre: 1 manzana o 2 mandarinas",
-     "1 ración",
-     78,
-     0.5,
-     20,
-     0.2
+     "Aceite de oliva virgen extra (ensalada)",
+     "1 chorrito (5 g)",
+     44,
+     0,
+     0,
+     5
     ]
    ],
    "rec": "Espaguetis normales (50 g en crudo) con 1 lata de atún al natural, el calabacín y el tomate. Al lado, 5 rodajas de tomate con 3 cucharadas de cottage."
