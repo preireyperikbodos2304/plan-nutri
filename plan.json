@@ -1687,6 +1687,45 @@
     ]
    ],
    "rec": "Comida en restaurante con Erik el viernes 18 (estimado)."
+  },
+  "cena_ligera_18": {
+   "n": "Cena ligera: revuelto de huevo y claras con calabacín + skyr",
+   "m": "cena",
+   "ing": [
+    [
+     "Huevo + claras",
+     "1 ud + 2 claras",
+     109,
+     13.7,
+     0.9,
+     5
+    ],
+    [
+     "Calabacín y champiñones",
+     "1 puñado grande (200 g)",
+     36,
+     3,
+     5,
+     0.6
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "1 cucharadita (5 g)",
+     44,
+     0,
+     0,
+     5
+    ],
+    [
+     "Skyr natural",
+     "1 tarrina grande (200 g)",
+     126,
+     22,
+     8,
+     0.4
+    ]
+   ],
+   "rec": "Cena ligera para compensar la comida del restaurante, sin pasar hambre."
   }
  },
  "week": {
@@ -1798,7 +1837,8 @@
    "cena": "salmon_16"
   },
   "2026-12-18": {
-   "comida": "restaurante_18"
+   "comida": "restaurante_18",
+   "cena": "cena_ligera_18"
   }
  },
  "sessions": {
