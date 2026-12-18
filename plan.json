@@ -1648,6 +1648,45 @@
     ]
    ],
    "rec": "Lo que cenaste el jueves 17 (estimado)."
+  },
+  "restaurante_18": {
+   "n": "Restaurante: trinxat + vedella amb bolets + medio trozo de tarta de queso",
+   "m": "comida",
+   "ing": [
+    [
+     "Trinxat (col, patata y algo de panceta)",
+     "1 plato de primero",
+     280,
+     6,
+     30,
+     15
+    ],
+    [
+     "Vedella amb bolets (ternera guisada con setas)",
+     "1 plato de segundo",
+     420,
+     35,
+     12,
+     25
+    ],
+    [
+     "Pan",
+     "1 trozo pequeño (estimado)",
+     80,
+     2.7,
+     16,
+     0.5
+    ],
+    [
+     "Tarta de queso",
+     "media porción",
+     200,
+     4,
+     16,
+     13
+    ]
+   ],
+   "rec": "Comida en restaurante con Erik el viernes 18 (estimado)."
   }
  },
  "week": {
@@ -1757,6 +1796,9 @@
    "comida": "arroz_verduras_16",
    "merienda": "merienda_16",
    "cena": "salmon_16"
+  },
+  "2026-12-18": {
+   "comida": "restaurante_18"
   }
  },
  "sessions": {
