@@ -1689,24 +1689,24 @@
    "rec": "Comida en restaurante con Erik el viernes 18 (estimado)."
   },
   "cena_ligera_18": {
-   "n": "Cena ligera: revuelto de huevo y claras con calabacín + skyr",
+   "n": "Cena ligera: crema de verduras + merluza a la plancha",
    "m": "cena",
    "ing": [
     [
-     "Huevo + claras",
-     "1 ud + 2 claras",
-     109,
-     13.7,
-     0.9,
-     5
+     "Crema de verduras (calabacín, puerro, zanahoria, judías verdes)",
+     "1 bol (300 ml)",
+     75,
+     3,
+     11,
+     1.5
     ],
     [
-     "Calabacín y champiñones",
-     "1 puñado grande (200 g)",
-     36,
-     3,
-     5,
-     0.6
+     "Merluza a la plancha o al vapor con limón",
+     "1 lomo mediano (150 g)",
+     129,
+     25.5,
+     0,
+     2.3
     ],
     [
      "Aceite de oliva virgen extra",
@@ -1715,17 +1715,9 @@
      0,
      0,
      5
-    ],
-    [
-     "Skyr natural",
-     "1 tarrina grande (200 g)",
-     126,
-     22,
-     8,
-     0.4
     ]
    ],
-   "rec": "Cena ligera para compensar la comida del restaurante, sin pasar hambre."
+   "rec": "Cena ligera y calentita para compensar la comida del restaurante. Si no tienes merluza: 1 lata de atún al natural sobre la crema o en ensalada de tomate."
   }
  },
  "week": {
