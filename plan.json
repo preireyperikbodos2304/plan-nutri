@@ -2922,11 +2922,11 @@
   ],
   [
    "t05",
-   "2026-12-18",
-   "09:00",
-   70,
-   "gym",
-   "torsoB"
+   "2026-12-20",
+   "00:00",
+   35,
+   "casa",
+   "casaB"
   ],
   [
    "t06",
@@ -2940,9 +2940,9 @@
    "t07",
    "2026-12-20",
    "00:00",
-   45,
+   30,
    "paseo",
-   "Paseo largo + estiramientos"
+   "Paseo de 30 min + estiramientos"
   ],
   [
    "t08",
@@ -3498,6 +3498,17 @@
    ],
    "workouts": [
     "t02"
+   ]
+  },
+  {
+   "id": "2026-12-18-a",
+   "date": "2026-12-18",
+   "meals": [
+    "desayuno",
+    "comida"
+   ],
+   "erik": [
+    "comida"
    ]
   }
  ]
