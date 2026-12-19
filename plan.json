@@ -1820,6 +1820,29 @@
     ]
    ],
    "rec": "Lo que comiste el sábado 19 (estimado)."
+  },
+  "merienda_19": {
+   "n": "Yogur griego 0 % + manzana al horno con canela",
+   "m": "merienda",
+   "ing": [
+    [
+     "Yogur griego light 0 %",
+     "3 cucharadas (45 g)",
+     25,
+     4.5,
+     1.8,
+     0
+    ],
+    [
+     "Manzana pequeña al horno con canela",
+     "1 ud (110 g)",
+     57,
+     0.3,
+     15,
+     0.2
+    ]
+   ],
+   "rec": "Lo que merendaste el sábado 19."
   }
  },
  "week": {
@@ -1939,7 +1962,8 @@
    "desayuno": "desayuno_viejo"
   },
   "2026-12-19": {
-   "comida": "comida_19"
+   "comida": "comida_19",
+   "merienda": "merienda_19"
   }
  },
  "sessions": {
