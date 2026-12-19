@@ -47,16 +47,24 @@
  ],
  "dishes": {
   "desayuno": {
-   "n": "Tostada del Lidl + café con leche de avena",
+   "n": "2 tostas Tastino de centeno con jamón cocido + café con leche de avena",
    "m": "desayuno",
    "ing": [
     [
-     "Tostada integral sésamo y lino (Lidl)",
-     "1 ud",
-     38,
-     1.2,
-     5.8,
-     1
+     "Tostas integrales de centeno y sésamo Tastino (Lidl)",
+     "2 ud (20 g)",
+     72,
+     2.2,
+     12,
+     1.2
+    ],
+    [
+     "Jamón cocido extra ahumado (Lidl)",
+     "2 lonchas (30 g)",
+     41,
+     5.9,
+     0.3,
+     1.8
     ],
     [
      "Bebida de avena sin azúcar",
@@ -75,7 +83,7 @@
      0
     ]
    ],
-   "rec": "Tu desayuno de siempre. Si un día puedes, pon 2 lonchas de pavo encima de la tostada (+30 kcal, +6 g de proteína)."
+   "rec": "Tu desayuno de siempre: 2 tostas de centeno con 2 lonchas de jamón cocido y el café con leche de avena."
   },
   "pollo_horno": {
    "n": "Pollo al horno con calabacín, berenjena y pimientos + huevo duro",
@@ -1718,6 +1726,37 @@
     ]
    ],
    "rec": "Cena ligera y calentita para compensar la comida del restaurante. Si no tienes merluza: 1 lata de atún al natural sobre la crema o en ensalada de tomate."
+  },
+  "desayuno_viejo": {
+   "n": "Tostada del Lidl + café con leche de avena",
+   "m": "desayuno",
+   "ing": [
+    [
+     "Tostada integral sésamo y lino (Lidl)",
+     "1 ud",
+     38,
+     1.2,
+     5.8,
+     1
+    ],
+    [
+     "Bebida de avena sin azúcar",
+     "200 ml",
+     80,
+     0.6,
+     13,
+     3
+    ],
+    [
+     "Café",
+     "1 taza",
+     2,
+     0,
+     0,
+     0
+    ]
+   ],
+   "rec": "Tu desayuno de siempre. Si un día puedes, pon 2 lonchas de pavo encima de la tostada (+30 kcal, +6 g de proteína)."
   }
  },
  "week": {
@@ -1810,17 +1849,20 @@
    "fiesta": "Comida de Reyes"
   },
   "2026-12-14": {
-   "cena": "media_fajita"
+   "cena": "media_fajita",
+   "desayuno": "desayuno_viejo"
   },
   "2026-12-17": {
    "cena": "cena_17",
    "comida": "pasta_pavo_17",
-   "merienda": "merienda_17"
+   "merienda": "merienda_17",
+   "desayuno": "desayuno_viejo"
   },
   "2026-12-15": {
    "comida": "media_fajita",
    "merienda": "merienda_ligera",
-   "cena": "cena_15"
+   "cena": "cena_15",
+   "desayuno": "desayuno_viejo"
   },
   "2026-12-16": {
    "desayuno": "solo_cafe",
@@ -1830,7 +1872,8 @@
   },
   "2026-12-18": {
    "comida": "restaurante_18",
-   "cena": "cena_ligera_18"
+   "cena": "cena_ligera_18",
+   "desayuno": "desayuno_viejo"
   }
  },
  "sessions": {
@@ -3372,13 +3415,6 @@
  ],
  "presets": [
   [
-   "Tostada del Lidl",
-   38,
-   1.2,
-   5.8,
-   1
-  ],
-  [
    "Café con leche de avena",
    82,
    0.6,
@@ -3461,6 +3497,20 @@
    12,
    2,
    0.4
+  ],
+  [
+   "Tostas Tastino centeno (2 ud)",
+   72,
+   2.2,
+   12,
+   1.2
+  ],
+  [
+   "Jamón cocido ahumado Lidl (30 g)",
+   41,
+   5.9,
+   0.3,
+   1.8
   ]
  ],
  "patches": [
