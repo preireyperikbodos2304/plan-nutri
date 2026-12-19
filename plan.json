@@ -1757,6 +1757,69 @@
     ]
    ],
    "rec": "Tu desayuno de siempre. Si un día puedes, pon 2 lonchas de pavo encima de la tostada (+30 kcal, +6 g de proteína)."
+  },
+  "comida_19": {
+   "n": "Ensalada de pepino con atún, cottage y salsa de yogur + puré de patata",
+   "m": "comida",
+   "ing": [
+    [
+     "Pepino",
+     "1 de 10-11 cm (120 g)",
+     14,
+     0.8,
+     2.6,
+     0.1
+    ],
+    [
+     "Cebolla",
+     "3 rodajas finas (10 g)",
+     4,
+     0.1,
+     0.9,
+     0
+    ],
+    [
+     "Atún claro al natural",
+     "1 lata escurrida (80 g)",
+     85,
+     19.5,
+     0,
+     0.8
+    ],
+    [
+     "Queso cottage (Aldi)",
+     "2 cucharadas (50 g)",
+     31,
+     6,
+     1,
+     0.2
+    ],
+    [
+     "Yogur light",
+     "1 cucharada (20 g)",
+     9,
+     0.9,
+     1.2,
+     0
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "1 chorrito (5 g)",
+     44,
+     0,
+     0,
+     5
+    ],
+    [
+     "Puré de patata",
+     "3 cucharadas (75 g)",
+     65,
+     1.5,
+     10,
+     2.5
+    ]
+   ],
+   "rec": "Lo que comiste el sábado 19 (estimado)."
   }
  },
  "week": {
@@ -1874,6 +1937,9 @@
    "comida": "restaurante_18",
    "cena": "cena_ligera_18",
    "desayuno": "desayuno_viejo"
+  },
+  "2026-12-19": {
+   "comida": "comida_19"
   }
  },
  "sessions": {
