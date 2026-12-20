@@ -1929,6 +1929,53 @@
     ]
    ],
    "rec": "Propuesta: el tercio de César con 1 lata de atún por encima y un skyr de postre."
+  },
+  "cena_19": {
+   "n": "Pita con ternera picada, queso y cottage + media cookie",
+   "m": "cena",
+   "ing": [
+    [
+     "Pan de pita pequeño",
+     "1 ud, menos de un palmo (50 g)",
+     140,
+     4.5,
+     28,
+     1
+    ],
+    [
+     "Ternera picada",
+     "1 palma (80 g)",
+     200,
+     15,
+     0,
+     15
+    ],
+    [
+     "Queso",
+     "1 puñadito (20 g)",
+     75,
+     5,
+     0,
+     6
+    ],
+    [
+     "Queso cottage (Aldi)",
+     "2 cucharadas (50 g)",
+     31,
+     6,
+     1,
+     0.2
+    ],
+    [
+     "Cookie de chocolate",
+     "media (25 g)",
+     120,
+     1.5,
+     15,
+     6
+    ]
+   ],
+   "rec": "Lo que cenaste el sábado 19 (estimado)."
   }
  },
  "week": {
@@ -2049,7 +2096,8 @@
   },
   "2026-12-19": {
    "comida": "comida_19",
-   "merienda": "merienda_19"
+   "merienda": "merienda_19",
+   "cena": "cena_19"
   },
   "2026-12-20": {
    "comida": "cesar_20",
