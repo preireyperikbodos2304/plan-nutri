@@ -2864,35 +2864,6 @@
      ]
     ],
     [
-     "B3 · Pecho y hombro",
-     [
-      [
-       "press_pecho",
-       "Press de pecho en máquina",
-       3,
-       "10",
-       "60 s",
-       17
-      ],
-      [
-       "laterales",
-       "Superserie: elevaciones laterales",
-       3,
-       "12",
-       "—",
-       3
-      ],
-      [
-       "press_hombro_manc",
-       "Superserie: press de hombro sentada",
-       3,
-       "10",
-       "60 s",
-       5
-      ]
-     ]
-    ],
-    [
      "B4 · Polea",
      [
       [
@@ -2975,10 +2946,10 @@
      "Final",
      [
       [
-       "bici",
-       "Bici: intervalos 30 s rápido / 30 s suave",
+       "cinta_incl",
+       "Cinta inclinada",
        1,
-       "10 min",
+       "5 min",
        "—",
        0
       ],
