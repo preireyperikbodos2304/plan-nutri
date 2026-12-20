@@ -2923,11 +2923,12 @@
      [
       [
        "cinta_incl",
-       "Cinta inclinada",
+       "Cinta inclinada (hecho: 13 min 33 s)",
        1,
-       "5 min",
+       "13:33",
        "—",
-       0
+       0,
+       "Pendiente 8-11 %, velocidad 4,5-5 km/h; la mayor parte entre 8 %/5 km/h y 11 %/5 km/h."
       ],
       [
        "estir",
@@ -3757,6 +3758,13 @@
    ],
    "workouts": [
     "t02"
+   ]
+  },
+  {
+   "id": "2026-12-20-gym",
+   "date": "2026-12-20",
+   "workouts": [
+    "t05"
    ]
   }
  ]
