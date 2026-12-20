@@ -2823,6 +2823,178 @@
    "cinta": false,
    "extra": "Sesión corta de hoy: unos 32 min en total.",
    "simple": true
+  },
+  "gym_privado_20": {
+   "n": "Gym del pueblo: cuerpo completo",
+   "ic": "💪",
+   "simple": true,
+   "zones": [
+    [
+     "B1 · Superserie mancuernas (3 vueltas)",
+     [
+      [
+       "goblet",
+       "Sentadilla goblet",
+       3,
+       "12",
+       "—",
+       11
+      ],
+      [
+       "bulgara",
+       "Sentadilla búlgara",
+       3,
+       "10/pierna",
+       "60 s",
+       8
+      ]
+     ]
+    ],
+    [
+     "B2 · Máquina",
+     [
+      [
+       "curl_fem",
+       "Curl de pierna en máquina",
+       3,
+       "12",
+       "60 s",
+       20
+      ]
+     ]
+    ],
+    [
+     "B3 · Pecho y hombro",
+     [
+      [
+       "press_pecho",
+       "Press de pecho en máquina",
+       3,
+       "10",
+       "60 s",
+       17
+      ],
+      [
+       "laterales",
+       "Superserie: elevaciones laterales",
+       3,
+       "12",
+       "—",
+       3
+      ],
+      [
+       "press_hombro_manc",
+       "Superserie: press de hombro sentada",
+       3,
+       "10",
+       "60 s",
+       5
+      ]
+     ]
+    ],
+    [
+     "B4 · Polea",
+     [
+      [
+       "jalon",
+       "Jalón al pecho",
+       3,
+       "12",
+       "60 s",
+       30
+      ],
+      [
+       "remo_polea",
+       "Remo bajo en polea",
+       3,
+       "12",
+       "60 s",
+       25
+      ]
+     ]
+    ],
+    [
+     "B5 · Superserie (3 vueltas)",
+     [
+      [
+       "hip_thrust_manc",
+       "Hip thrust con mancuerna",
+       3,
+       "15",
+       "—",
+       10
+      ],
+      [
+       "slam",
+       "Slam con balón medicinal",
+       3,
+       "10",
+       "—",
+       0
+      ],
+      [
+       "russian",
+       "Russian twist",
+       3,
+       "20",
+       "60 s",
+       0
+      ]
+     ]
+    ],
+    [
+     "B6 · Pilates (reformer o colchoneta, 2 vueltas)",
+     [
+      [
+       "footwork",
+       "Footwork",
+       2,
+       "10",
+       "—",
+       0
+      ],
+      [
+       "puente",
+       "Puente de glúteo",
+       2,
+       "10",
+       "—",
+       0
+      ],
+      [
+       "hundred",
+       "The hundred",
+       2,
+       "10 respiraciones",
+       "30 s",
+       0
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "bici",
+       "Bici: intervalos 30 s rápido / 30 s suave",
+       1,
+       "10 min",
+       "—",
+       0
+      ],
+      [
+       "estir",
+       "Estiramientos",
+       1,
+       "5 min",
+       "—",
+       0
+      ]
+     ]
+    ]
+   ],
+   "cinta": false,
+   "extra": "Calentamiento hecho: 5 min de cinta."
   }
  },
  "runLevels": {
@@ -3056,10 +3228,10 @@
   [
    "t05",
    "2026-12-20",
-   "00:00",
-   35,
-   "casa",
-   "casaB"
+   "10:00",
+   70,
+   "gym",
+   "gym_privado_20"
   ],
   [
    "t06",
