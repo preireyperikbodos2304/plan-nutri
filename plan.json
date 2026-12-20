@@ -1843,6 +1843,92 @@
     ]
    ],
    "rec": "Lo que merendaste el sábado 19."
+  },
+  "cesar_20": {
+   "n": "Ensalada César de restaurante (2/3)",
+   "m": "comida",
+   "ing": [
+    [
+     "Canónigos",
+     "2/3 de 2 puñaditos",
+     10,
+     1,
+     1,
+     0.2
+    ],
+    [
+     "Pollo",
+     "2/3 de la ración (80 g)",
+     130,
+     20,
+     0,
+     6
+    ],
+    [
+     "Parmesano en láminas",
+     "unas pocas (10 g)",
+     40,
+     3.5,
+     0,
+     2.8
+    ],
+    [
+     "Huevo duro rallado",
+     "un poco",
+     25,
+     2,
+     0.2,
+     1.7
+    ],
+    [
+     "Picatostes",
+     "muy pocos (10 g)",
+     45,
+     1,
+     6,
+     2
+    ],
+    [
+     "Salsa César",
+     "2/3 de la ración (25 g)",
+     150,
+     0.5,
+     1,
+     16
+    ]
+   ],
+   "rec": "Lo que comiste el domingo 20 (estimado)."
+  },
+  "cena_20": {
+   "n": "1/3 de ensalada César + atún + skyr",
+   "m": "cena",
+   "ing": [
+    [
+     "Ensalada César (1/3 que sobró)",
+     "1/3 de ración",
+     200,
+     14,
+     4,
+     14.4
+    ],
+    [
+     "Atún al natural",
+     "1 lata escurrida (80 g)",
+     85,
+     19.5,
+     0,
+     0.8
+    ],
+    [
+     "Skyr natural (postre)",
+     "1 tarrina grande (200 g)",
+     126,
+     22,
+     8,
+     0.4
+    ]
+   ],
+   "rec": "Propuesta: el tercio de César con 1 lata de atún por encima y un skyr de postre."
   }
  },
  "week": {
@@ -1964,6 +2050,10 @@
   "2026-12-19": {
    "comida": "comida_19",
    "merienda": "merienda_19"
+  },
+  "2026-12-20": {
+   "comida": "cesar_20",
+   "cena": "cena_20"
   }
  },
  "sessions": {
