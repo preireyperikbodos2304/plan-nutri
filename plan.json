@@ -3338,26 +3338,26 @@
   [
    "t08",
    "2026-12-21",
-   "10:00",
-   35,
-   "casa",
-   "casaA"
+   "00:00",
+   75,
+   "gym",
+   "pierna"
   ],
   [
    "t09",
    "2026-12-22",
-   "10:00",
-   40,
-   "run",
-   1
+   "09:00",
+   75,
+   "gym",
+   "torsoA"
   ],
   [
    "t10",
    "2026-12-23",
-   "10:00",
-   35,
-   "casa",
-   "casaB"
+   "09:00",
+   75,
+   "gym",
+   "gluteo"
   ],
   [
    "t11",
@@ -3710,6 +3710,14 @@
    45,
    "otro",
    "Merienda con Erik"
+  ],
+  [
+   "v3",
+   "2026-12-21",
+   "00:00",
+   0,
+   "viaje",
+   "En Barcelona hasta el miércoles 23 por la mañana (gym de siempre)"
   ]
  ],
  "rewards": [
