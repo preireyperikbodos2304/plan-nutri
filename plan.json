@@ -3092,17 +3092,17 @@
       [
        "sent_barra",
        "Sentadilla con barra",
-       4,
+       3,
        "10",
-       "90 s",
+       "60 s",
        10
       ],
       [
        "zancada",
        "Zancadas con mancuernas",
-       3,
+       2,
        "10/pierna",
-       "75 s",
+       "45 s",
        6,
        "Paso largo, rodilla de atrás casi al suelo, tronco recto."
       ]
@@ -3116,7 +3116,7 @@
        "Prensa",
        3,
        "12",
-       "90 s",
+       "60 s",
        53
       ],
       [
@@ -3124,7 +3124,7 @@
        "Extensión de cuádriceps",
        3,
        "15",
-       "60 s",
+       "45 s",
        25
       ],
       [
@@ -3143,17 +3143,17 @@
       [
        "plancha",
        "Plancha",
-       3,
+       2,
        "30-45 s",
-       "45 s",
+       "0 s (superserie con elevaciones)",
        0
       ],
       [
        "elev_piernas",
        "Elevaciones de piernas",
-       3,
+       2,
        "12",
-       "45 s",
+       "45 s tras la superserie",
        0
       ]
      ]
