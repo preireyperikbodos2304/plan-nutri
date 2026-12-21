@@ -1976,6 +1976,45 @@
     ]
    ],
    "rec": "Lo que cenaste el sábado 19 (estimado)."
+  },
+  "comida_21": {
+   "n": "Hamburguesa de ternera a la plancha con calabacín y champiñones",
+   "m": "comida",
+   "ing": [
+    [
+     "Hamburguesa de ternera",
+     "1 mediana (110 g)",
+     235,
+     19,
+     2,
+     17
+    ],
+    [
+     "Calabacín a la plancha",
+     "7-8 rodajas finas (70 g)",
+     12,
+     0.9,
+     2,
+     0.2
+    ],
+    [
+     "Champiñones a la plancha",
+     "2 ud (30 g)",
+     7,
+     0.9,
+     1,
+     0.1
+    ],
+    [
+     "Aceite de oliva",
+     "unas gotas (3 g)",
+     27,
+     0,
+     0,
+     3
+    ]
+   ],
+   "rec": "Lo que comiste el lunes 21."
   }
  },
  "week": {
@@ -2102,6 +2141,9 @@
   "2026-12-20": {
    "comida": "cesar_20",
    "cena": "cena_20"
+  },
+  "2026-12-21": {
+   "comida": "comida_21"
   }
  },
  "sessions": {
