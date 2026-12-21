@@ -2056,7 +2056,7 @@
    "rec": "Lo que merendaste el lunes 21."
   },
   "cena_21": {
-   "n": "Fajitas de garbanzos con pimiento, champiñones, jamón serrano y cottage",
+   "n": "Fajitas de hamburguesa desmenuzada con pimiento, champiñones y cottage",
    "m": "cena",
    "ing": [
     [
@@ -2068,12 +2068,12 @@
      4
     ],
     [
-     "Garbanzos cocidos",
-     "medio bote (120 g)",
-     150,
-     8.5,
+     "Hamburguesa de ternera",
+     "1 entera desmenuzada (110 g)",
+     235,
      19,
-     3
+     2,
+     17
     ],
     [
      "Pimiento rojo y verde",
@@ -2092,34 +2092,18 @@
      0.1
     ],
     [
-     "Jamón serrano",
-     "3 lonchas en tiras (30 g)",
-     75,
-     10,
-     0,
-     4
-    ],
-    [
      "Queso cottage (Aldi)",
      "lo que te queda (~2 cucharadas, 50 g)",
      31,
      6,
      1,
      0.2
-    ],
-    [
-     "Aceite de oliva",
-     "1 cucharadita (5 g)",
-     44,
-     0,
-     0,
-     5
     ]
    ],
-   "rec": "Saltea en la sartén el pimiento y los champiñones con el aceite. Añade los garbanzos escurridos con pimentón o comino y aplasta unos cuantos. Al final pon las tiras de jamón 30 s. Rellena las tortillas calientes y pon el cottage por encima."
+   "rec": "Desmenuza la hamburguesa en la sartén sin aceite (ya suelta su grasa). Añade el pimiento y los champiñones hasta que estén tiernos, con pimentón o comino. Rellena las tortillas y pon el cottage por encima."
   },
   "comida_22": {
-   "n": "Pasta con tomate y hamburguesa desmenuzada + judías verdes",
+   "n": "Pasta con tomate, jamón serrano y queso de oveja + judías verdes",
    "m": "comida",
    "ing": [
     [
@@ -2131,14 +2115,6 @@
      1
     ],
     [
-     "Hamburguesa de ternera",
-     "1 ud desmenuzada (110 g)",
-     235,
-     19,
-     2,
-     17
-    ],
-    [
      "Tomate frito",
      "3 cucharadas (50 g)",
      40,
@@ -2147,12 +2123,20 @@
      1.5
     ],
     [
-     "Judías verdes congeladas",
-     "1 plato de postre (150 g)",
-     45,
-     3,
-     7,
-     0.3
+     "Jamón serrano",
+     "3 lonchas en tiras (30 g)",
+     75,
+     10,
+     0,
+     4
+    ],
+    [
+     "Queso de oveja rallado o en virutas",
+     "1 cucharada colmada (15 g)",
+     60,
+     4,
+     0,
+     5
     ],
     [
      "Culín de calabacín",
@@ -2161,9 +2145,17 @@
      0.5,
      1,
      0.1
+    ],
+    [
+     "Judías verdes congeladas",
+     "1 plato de postre (150 g)",
+     45,
+     3,
+     7,
+     0.3
     ]
    ],
-   "rec": "Desmenuza la hamburguesa en la sartén sin aceite y dórala. Añade el calabacín picado y el tomate frito, y mézclalo con la pasta. Las judías, hervidas o al micro, de acompañamiento."
+   "rec": "Saltea el calabacín picado, añade las tiras de jamón 30 s y el tomate frito. Mezcla con la pasta y pon el queso por encima. Las judías, hervidas o al micro, de acompañamiento."
   },
   "merienda_22": {
    "n": "Yogur con manzana y 3 nueces",
