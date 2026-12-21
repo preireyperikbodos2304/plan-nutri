@@ -3083,7 +3083,7 @@
    "extra": "Calentamiento hecho: 5 min de cinta."
   },
   "pierna_21": {
-   "n": "Pierna + core (21 dic)",
+   "n": "Pierna (21 dic)",
    "ic": "🦵",
    "zones": [
     [
@@ -3134,27 +3134,6 @@
        "15",
        "45 s",
        50
-      ]
-     ]
-    ],
-    [
-     "Core",
-     [
-      [
-       "plancha",
-       "Plancha",
-       2,
-       "30-45 s",
-       "0 s (superserie con elevaciones)",
-       0
-      ],
-      [
-       "elev_piernas",
-       "Elevaciones de piernas",
-       2,
-       "12",
-       "45 s tras la superserie",
-       0
       ]
      ]
     ],
