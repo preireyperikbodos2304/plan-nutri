@@ -2250,6 +2250,45 @@
     ]
    ],
    "rec": "Todo troceado en un bol. Aliña con aceite, sal y un poco de vinagre o limón."
+  },
+  "desayuno_wrap": {
+   "n": "Café con leche + wrap tostado de jamón serrano y queso crema",
+   "m": "desayuno",
+   "ing": [
+    [
+     "Café con leche de avena sin azúcar",
+     "1 taza",
+     40,
+     0.5,
+     6,
+     1.5
+    ],
+    [
+     "Tortilla de fajita",
+     "1 ud",
+     90,
+     2.5,
+     15,
+     2
+    ],
+    [
+     "Jamón serrano",
+     "2 lonchas (20 g)",
+     50,
+     6.5,
+     0,
+     2.7
+    ],
+    [
+     "Queso Philadelphia",
+     "1 cucharadita fina (10 g)",
+     25,
+     0.6,
+     0.4,
+     2.4
+    ]
+   ],
+   "rec": "Unta la tortilla con una capa fina de queso, pon el jamón, enróllala y tuéstala 1 minuto por cada lado en la sartén sin aceite."
   }
  },
  "week": {
@@ -2293,7 +2332,8 @@
   "2026-12-23": {
    "comida": "comida_ligera",
    "cena": "fiesta_cena",
-   "fiesta": "Cena de Navidad con amigas"
+   "fiesta": "Cena de Navidad con amigas",
+   "desayuno": "desayuno_wrap"
   },
   "2026-12-24": {
    "comida": "comida_ligera",
@@ -2385,7 +2425,8 @@
   "2026-12-22": {
    "comida": "comida_22",
    "merienda": "merienda_22",
-   "cena": "cena_22"
+   "cena": "cena_22",
+   "desayuno": "desayuno_wrap"
   }
  },
  "sessions": {
