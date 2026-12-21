@@ -2054,6 +2054,210 @@
     ]
    ],
    "rec": "Lo que merendaste el lunes 21."
+  },
+  "cena_21": {
+   "n": "Fajitas de garbanzos con pimiento, champiñones, jamón serrano y cottage",
+   "m": "cena",
+   "ing": [
+    [
+     "Tortillas de fajita",
+     "2 ud",
+     180,
+     5,
+     30,
+     4
+    ],
+    [
+     "Garbanzos cocidos",
+     "medio bote (120 g)",
+     150,
+     8.5,
+     19,
+     3
+    ],
+    [
+     "Pimiento rojo y verde",
+     "un cuarto de cada uno, en tiras (60 g)",
+     15,
+     0.6,
+     3,
+     0.2
+    ],
+    [
+     "Champiñones",
+     "2 ud laminados (30 g)",
+     7,
+     0.9,
+     1,
+     0.1
+    ],
+    [
+     "Jamón serrano",
+     "3 lonchas en tiras (30 g)",
+     75,
+     10,
+     0,
+     4
+    ],
+    [
+     "Queso cottage (Aldi)",
+     "lo que te queda (~2 cucharadas, 50 g)",
+     31,
+     6,
+     1,
+     0.2
+    ],
+    [
+     "Aceite de oliva",
+     "1 cucharadita (5 g)",
+     44,
+     0,
+     0,
+     5
+    ]
+   ],
+   "rec": "Saltea en la sartén el pimiento y los champiñones con el aceite. Añade los garbanzos escurridos con pimentón o comino y aplasta unos cuantos. Al final pon las tiras de jamón 30 s. Rellena las tortillas calientes y pon el cottage por encima."
+  },
+  "comida_22": {
+   "n": "Pasta con tomate y hamburguesa desmenuzada + judías verdes",
+   "m": "comida",
+   "ing": [
+    [
+     "Pasta",
+     "1 puñado en seco (60 g)",
+     210,
+     7.5,
+     42,
+     1
+    ],
+    [
+     "Hamburguesa de ternera",
+     "1 ud desmenuzada (110 g)",
+     235,
+     19,
+     2,
+     17
+    ],
+    [
+     "Tomate frito",
+     "3 cucharadas (50 g)",
+     40,
+     0.8,
+     6,
+     1.5
+    ],
+    [
+     "Judías verdes congeladas",
+     "1 plato de postre (150 g)",
+     45,
+     3,
+     7,
+     0.3
+    ],
+    [
+     "Culín de calabacín",
+     "el trozo que te queda (40 g)",
+     7,
+     0.5,
+     1,
+     0.1
+    ]
+   ],
+   "rec": "Desmenuza la hamburguesa en la sartén sin aceite y dórala. Añade el calabacín picado y el tomate frito, y mézclalo con la pasta. Las judías, hervidas o al micro, de acompañamiento."
+  },
+  "merienda_22": {
+   "n": "Yogur con manzana y 3 nueces",
+   "m": "merienda",
+   "ing": [
+    [
+     "Yogur",
+     "1 ud (el último)",
+     60,
+     4,
+     5,
+     2
+    ],
+    [
+     "Manzana",
+     "1 pequeña troceada",
+     57,
+     0.3,
+     15,
+     0.2
+    ],
+    [
+     "Nueces",
+     "3 mitades (6 g)",
+     40,
+     0.9,
+     0.8,
+     4
+    ]
+   ],
+   "rec": "Con canela si tienes."
+  },
+  "cena_22": {
+   "n": "Ensalada de garbanzos con queso de oveja y jamón serrano",
+   "m": "cena",
+   "ing": [
+    [
+     "Lechuga",
+     "1 cogollo pequeño",
+     8,
+     0.6,
+     1,
+     0.1
+    ],
+    [
+     "Tomate",
+     "1 tomate (180 g)",
+     32,
+     1.6,
+     6,
+     0.4
+    ],
+    [
+     "Zanahoria rallada",
+     "1 ud (60 g)",
+     25,
+     0.6,
+     5,
+     0.1
+    ],
+    [
+     "Garbanzos cocidos",
+     "el resto del bote (120 g)",
+     150,
+     8.5,
+     19,
+     3
+    ],
+    [
+     "Queso de oveja",
+     "4-5 dados (30 g)",
+     120,
+     8,
+     0,
+     10
+    ],
+    [
+     "Jamón serrano",
+     "3 lonchas (30 g)",
+     75,
+     10,
+     0,
+     4
+    ],
+    [
+     "Aceite de oliva",
+     "1 cucharadita (5 g)",
+     44,
+     0,
+     0,
+     5
+    ]
+   ],
+   "rec": "Todo troceado en un bol. Aliña con aceite, sal y un poco de vinagre o limón."
   }
  },
  "week": {
@@ -2183,7 +2387,13 @@
   },
   "2026-12-21": {
    "comida": "comida_21",
-   "merienda": "merienda_21"
+   "merienda": "merienda_21",
+   "cena": "cena_21"
+  },
+  "2026-12-22": {
+   "comida": "comida_22",
+   "merienda": "merienda_22",
+   "cena": "cena_22"
   }
  },
  "sessions": {
