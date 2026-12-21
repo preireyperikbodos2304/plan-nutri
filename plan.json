@@ -3081,6 +3081,99 @@
    ],
    "cinta": false,
    "extra": "Calentamiento hecho: 5 min de cinta."
+  },
+  "pierna_21": {
+   "n": "Pierna + core (21 dic)",
+   "ic": "🦵",
+   "zones": [
+    [
+     "Peso libre",
+     [
+      [
+       "sent_barra",
+       "Sentadilla con barra",
+       4,
+       "10",
+       "90 s",
+       10
+      ],
+      [
+       "zancada",
+       "Zancadas con mancuernas",
+       3,
+       "10/pierna",
+       "75 s",
+       6,
+       "Paso largo, rodilla de atrás casi al suelo, tronco recto."
+      ]
+     ]
+    ],
+    [
+     "Máquinas",
+     [
+      [
+       "prensa",
+       "Prensa",
+       3,
+       "12",
+       "90 s",
+       53
+      ],
+      [
+       "ext_cuad",
+       "Extensión de cuádriceps",
+       3,
+       "15",
+       "60 s",
+       25
+      ],
+      [
+       "aductores",
+       "Aductores (abductores interiores)",
+       3,
+       "15",
+       "45 s",
+       27
+      ]
+     ]
+    ],
+    [
+     "Core",
+     [
+      [
+       "plancha",
+       "Plancha",
+       3,
+       "30-45 s",
+       "45 s",
+       0
+      ],
+      [
+       "elev_piernas",
+       "Elevaciones de piernas",
+       3,
+       "12",
+       "45 s",
+       0
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "cinta_incl",
+       "Cinta inclinada",
+       1,
+       "15 min",
+       "—",
+       0,
+       "Pendiente 8-11 %, velocidad 4,5-5 km/h."
+      ]
+     ]
+    ]
+   ],
+   "cinta": false
   }
  },
  "runLevels": {
@@ -3339,9 +3432,9 @@
    "t08",
    "2026-12-21",
    "00:00",
-   75,
+   65,
    "gym",
-   "pierna"
+   "pierna_21"
   ],
   [
    "t09",
