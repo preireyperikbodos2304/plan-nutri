@@ -3509,20 +3509,20 @@
        "12-15",
        "45 s",
        0
+      ],
+      [
+       "remo_polea_1b",
+       "Remo en polea a una mano",
+       3,
+       "10/brazo",
+       "60 s",
+       45
       ]
      ]
     ],
     [
      "Peso libre",
      [
-      [
-       "remo_manc",
-       "Remo con mancuerna a una mano",
-       3,
-       "10/lado",
-       "60 s",
-       9
-      ],
       [
        "curl",
        "Curl con mancuernas",
