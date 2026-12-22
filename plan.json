@@ -3470,6 +3470,103 @@
     ]
    ],
    "cinta": false
+  },
+  "torsoA_22": {
+   "n": "Torso A + correr-caminar (22 dic)",
+   "ic": "💪",
+   "zones": [
+    [
+     "Máquinas",
+     [
+      [
+       "jalon",
+       "Jalón al pecho",
+       4,
+       "10-12",
+       "75 s",
+       30
+      ],
+      [
+       "remo_maq",
+       "Remo en máquina",
+       3,
+       "12",
+       "60 s",
+       25
+      ],
+      [
+       "facepull",
+       "Face pull en polea",
+       3,
+       "15",
+       "45 s",
+       0
+      ],
+      [
+       "triceps_polea",
+       "Extensión de tríceps en polea",
+       3,
+       "12-15",
+       "45 s",
+       0
+      ]
+     ]
+    ],
+    [
+     "Peso libre",
+     [
+      [
+       "remo_manc",
+       "Remo con mancuerna a una mano",
+       3,
+       "10/lado",
+       "60 s",
+       9
+      ],
+      [
+       "curl",
+       "Curl con mancuernas",
+       3,
+       "12",
+       "45 s",
+       6
+      ]
+     ]
+    ],
+    [
+     "Cardio correr-caminar",
+     [
+      [
+       "calent_cinta",
+       "Calentamiento caminando rápido",
+       1,
+       "5 min",
+       "—",
+       0,
+       "Cinta plana, 5,5 km/h."
+      ],
+      [
+       "run_int",
+       "Intervalos: 1 min trote + 2 min caminar",
+       8,
+       "1 + 2 min",
+       "—",
+       0,
+       "Trote suave 7-7,5 km/h (puedes hablar a frases cortas); caminar 5 km/h. Si te falta el aire, alarga el caminar. Ten el inhalador a mano."
+      ],
+      [
+       "enfri",
+       "Vuelta a la calma caminando",
+       1,
+       "3 min",
+       "—",
+       0,
+       "4,5 km/h."
+      ]
+     ]
+    ]
+   ],
+   "cinta": false
   }
  },
  "runLevels": {
@@ -3738,7 +3835,7 @@
    "09:00",
    75,
    "gym",
-   "torsoA"
+   "torsoA_22"
   ],
   [
    "t10",
