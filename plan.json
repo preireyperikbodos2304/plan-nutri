@@ -2056,54 +2056,46 @@
    "rec": "Lo que merendaste el lunes 21."
   },
   "cena_21": {
-   "n": "Fajitas de hamburguesa desmenuzada con pimiento, champiñones y cottage",
+   "n": "Patata cocida al micro con salteado de champiñón y judías verdes",
    "m": "cena",
    "ing": [
     [
-     "Tortillas de fajita",
-     "2 ud",
-     180,
-     5,
-     30,
-     4
-    ],
-    [
-     "Hamburguesa de ternera",
-     "1 entera desmenuzada (110 g)",
-     235,
-     19,
-     2,
-     17
-    ],
-    [
-     "Pimiento rojo y verde",
-     "un cuarto de cada uno, en tiras (60 g)",
-     15,
-     0.6,
-     3,
+     "Patata cocida (microondas)",
+     "1 mediana (170 g)",
+     145,
+     3.4,
+     32,
      0.2
     ],
     [
-     "Champiñones",
-     "2 ud laminados (30 g)",
-     7,
-     0.9,
-     1,
+     "Champiñón",
+     "1 grande de unos 5 cm (20 g)",
+     4,
+     0.6,
+     0.6,
      0.1
     ],
     [
-     "Queso cottage (Aldi)",
-     "lo que te queda (~2 cucharadas, 50 g)",
+     "Judías verdes",
+     "1 puñado (100 g)",
      31,
-     6,
-     1,
+     1.8,
+     5,
      0.2
+    ],
+    [
+     "Aceite de oliva",
+     "1 cucharadita (5 g)",
+     44,
+     0,
+     0,
+     5
     ]
    ],
-   "rec": "Desmenuza la hamburguesa en la sartén sin aceite (ya suelta su grasa). Añade el pimiento y los champiñones hasta que estén tiernos, con pimentón o comino. Rellena las tortillas y pon el cottage por encima."
+   "rec": "Lo que cenaste el lunes 21."
   },
   "comida_22": {
-   "n": "Pasta con tomate, jamón serrano y queso de oveja + judías verdes",
+   "n": "Pasta con tomate y hamburguesa desmenuzada + judías verdes",
    "m": "comida",
    "ing": [
     [
@@ -2115,28 +2107,20 @@
      1
     ],
     [
+     "Hamburguesa de ternera",
+     "1 ud desmenuzada (110 g)",
+     235,
+     19,
+     2,
+     17
+    ],
+    [
      "Tomate frito",
      "3 cucharadas (50 g)",
      40,
      0.8,
      6,
      1.5
-    ],
-    [
-     "Jamón serrano",
-     "3 lonchas en tiras (30 g)",
-     75,
-     10,
-     0,
-     4
-    ],
-    [
-     "Queso de oveja rallado o en virutas",
-     "1 cucharada colmada (15 g)",
-     60,
-     4,
-     0,
-     5
     ],
     [
      "Culín de calabacín",
@@ -2155,7 +2139,7 @@
      0.3
     ]
    ],
-   "rec": "Saltea el calabacín picado, añade las tiras de jamón 30 s y el tomate frito. Mezcla con la pasta y pon el queso por encima. Las judías, hervidas o al micro, de acompañamiento."
+   "rec": "Desmenuza la hamburguesa en la sartén sin aceite y dórala. Añade el calabacín picado y el tomate frito, y mézclalo con la pasta. Las judías, hervidas o al micro, de acompañamiento."
   },
   "merienda_22": {
    "n": "Yogur con manzana y 3 nueces",
@@ -2247,6 +2231,14 @@
      0,
      0,
      5
+    ],
+    [
+     "Queso cottage (Aldi)",
+     "lo que te queda (~2 cucharadas, 50 g)",
+     31,
+     6,
+     1,
+     0.2
     ]
    ],
    "rec": "Todo troceado en un bol. Aliña con aceite, sal y un poco de vinagre o limón."
