@@ -3513,10 +3513,18 @@
       [
        "remo_polea_1b",
        "Remo en polea a una mano",
-       3,
+       1,
        "10/brazo",
        "60 s",
        45
+      ],
+      [
+       "pollito",
+       "Elevación «pollito» (hombro, codos doblados)",
+       2,
+       "12",
+       "45 s",
+       15
       ],
       [
        "curl_polea",
