@@ -3517,19 +3517,15 @@
        "10/brazo",
        "60 s",
        45
-      ]
-     ]
-    ],
-    [
-     "Peso libre",
-     [
+      ],
       [
-       "curl",
-       "Curl con mancuernas",
+       "curl_polea",
+       "Curl en polea baja con barra",
        3,
        "12",
        "45 s",
-       6
+       12,
+       "Empieza con 10-15 kg."
       ]
      ]
     ],
