@@ -3656,6 +3656,69 @@
      ]
     ]
    ]
+  },
+  "casa_27": {
+   "n": "Exprés en casa (20 min)",
+   "ic": "🏠",
+   "simple": true,
+   "cinta": false,
+   "zones": [
+    [
+     "Circuito (2-3 vueltas, 60 s de descanso entre vueltas)",
+     [
+      [
+       "sent_aire",
+       "Sentadilla",
+       3,
+       "15",
+       "—",
+       0,
+       "Baja como si te sentaras en una silla."
+      ],
+      [
+       "puente",
+       "Puente de glúteo",
+       3,
+       "15",
+       "—",
+       0,
+       "Aprieta 2 s arriba."
+      ],
+      [
+       "zanc_atras",
+       "Zancada atrás",
+       3,
+       "10/pierna",
+       "—",
+       0
+      ],
+      [
+       "flex_rodillas",
+       "Flexiones apoyando rodillas",
+       3,
+       "8",
+       "—",
+       0
+      ],
+      [
+       "superman",
+       "Superman (espalda, boca abajo)",
+       3,
+       "12",
+       "—",
+       0
+      ],
+      [
+       "plancha",
+       "Plancha",
+       3,
+       "30 s",
+       "—",
+       0
+      ]
+     ]
+    ]
+   ]
   }
  },
  "runLevels": {
@@ -3736,11 +3799,11 @@
   ],
   [
    "v2",
-   "2026-12-27",
+   "2026-12-28",
    "00:00",
    0,
    "viaje",
-   "Francia con Erik (27-30 dic)"
+   "Francia con Erik (28-30 dic)"
   ],
   [
    "v3",
@@ -3936,7 +3999,7 @@
   ],
   [
    "t14",
-   "2026-12-27",
+   "2026-12-28",
    "00:00",
    0,
    "pasos",
@@ -4277,6 +4340,14 @@
    30,
    "gym",
    "gym_25"
+  ],
+  [
+   "t16",
+   "2026-12-27",
+   "00:00",
+   20,
+   "casa",
+   "casa_27"
   ]
  ],
  "rewards": [
