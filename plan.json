@@ -2296,6 +2296,21 @@
     ]
    ],
    "rec": "Hoy no has merendado."
+  },
+  "cena_26": {
+   "n": "2 canelones",
+   "m": "cena",
+   "ing": [
+    [
+     "Canelones de carne con bechamel",
+     "2 ud",
+     360,
+     18,
+     30,
+     18
+    ]
+   ],
+   "rec": "Lo que cenaste el sábado 26."
   }
  },
  "week": {
@@ -2355,7 +2370,7 @@
   },
   "2026-12-26": {
    "comida": "fiesta_comida",
-   "cena": "revuelto",
+   "cena": "cena_26",
    "fiesta": "Comida de San Esteban"
   },
   "2026-12-27": {
@@ -3918,14 +3933,6 @@
    45,
    "paseo",
    "Paseo después de la comida de Navidad"
-  ],
-  [
-   "t13",
-   "2026-12-26",
-   "00:00",
-   35,
-   "casa",
-   "casaA"
   ],
   [
    "t14",
