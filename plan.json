@@ -3586,6 +3586,61 @@
     ]
    ],
    "cinta": false
+  },
+  "gym_25": {
+   "n": "Gym exprés (25 dic)",
+   "ic": "🍑",
+   "simple": true,
+   "cinta": false,
+   "zones": [
+    [
+     "Calentamiento",
+     [
+      [
+       "calent_cinta",
+       "Cinta caminando",
+       1,
+       "5 min",
+       "—",
+       0
+      ]
+     ]
+    ],
+    [
+     "Máquinas",
+     [
+      [
+       "ext_cuad",
+       "Extensión de cuádriceps",
+       3,
+       "12",
+       "60 s",
+       25
+      ],
+      [
+       "patada_polea",
+       "Patada de glúteo en polea",
+       3,
+       "12/pierna",
+       "45 s",
+       15
+      ]
+     ]
+    ],
+    [
+     "Final",
+     [
+      [
+       "cinta_incl",
+       "Cinta inclinada (hecho: 10 min, inclinación 11, 5 km/h)",
+       1,
+       "10 min",
+       "—",
+       0
+      ]
+     ]
+    ]
+   ]
   }
  },
  "runLevels": {
@@ -3855,22 +3910,6 @@
    75,
    "gym",
    "torsoA_22"
-  ],
-  [
-   "t10",
-   "2026-12-23",
-   "09:00",
-   75,
-   "gym",
-   "gluteo"
-  ],
-  [
-   "t11",
-   "2026-12-24",
-   "10:00",
-   40,
-   "run",
-   2
   ],
   [
    "t12",
@@ -4223,6 +4262,14 @@
    0,
    "viaje",
    "En Barcelona hasta el miércoles 23 por la mañana (gym de siempre)"
+  ],
+  [
+   "t15",
+   "2026-12-25",
+   "18:30",
+   30,
+   "gym",
+   "gym_25"
   ]
  ],
  "rewards": [
@@ -4416,6 +4463,13 @@
    "date": "2026-12-20",
    "workouts": [
     "t05"
+   ]
+  },
+  {
+   "id": "2026-12-25-gym",
+   "date": "2026-12-25",
+   "workouts": [
+    "t15"
    ]
   }
  ]
